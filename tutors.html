@@ -160,6 +160,8 @@ nav a:first-child[aria-current=page]::after{width:calc(100% - 8px)}
 @media(max-width:1560px){nav{font-size:18px}nav a+a::before{margin-inline:9px}.logo img{height:66px}header .wrap{gap:14px;min-height:112px}.login{font-size:19px;min-height:48px;padding:0 18px}}
 .navplan{color:var(--gold)!important}
 @media(max-width:1500px){header .wrap{flex-wrap:wrap;row-gap:4px;min-height:0;padding:26px 44px 26px;gap:10px}.acts{margin-inline-start:auto}nav{order:3;width:100%;flex-wrap:wrap;justify-content:center;row-gap:2px;font-size:18px;padding-top:6px;border-top:1px solid color-mix(in srgb,var(--gold) 45%,transparent)}nav a{padding:6px 2px}nav a[aria-current=page]::after{width:calc(100% - 4px);inset-inline-end:2px}nav a+a::before{margin-inline:8px}.logo img{height:60px}.login{padding:0 16px;font-size:18px;min-height:46px}}
+header.two .wrap{flex-wrap:wrap;row-gap:4px;min-height:0;padding:26px 44px 26px;gap:10px}header.two .acts{margin-inline-start:auto}header.two nav{order:3;width:100%;flex-wrap:wrap;justify-content:center;row-gap:2px;font-size:18px;padding-top:6px;border-top:1px solid color-mix(in srgb,var(--gold) 45%,transparent)}header.two nav a{padding:6px 2px}header.two nav a[aria-current=page]::after{width:calc(100% - 4px);inset-inline-end:2px}header.two nav a+a::before{margin-inline:8px}header.two .logo img{height:60px}header.two .login{padding:0 16px;font-size:18px;min-height:46px}
+header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}.acts{flex:none}
 @media(max-width:640px){header .wrap{padding:22px 30px 32px}nav{font-size:16px;column-gap:14px}nav a+a::before{content:none}nav a{padding:5px 0}.logo img{height:48px}.login{padding:0 12px;font-size:16px;min-height:42px}.fav{width:40px}.fav svg{width:26px;height:26px}}
 .burger{display:none!important}
 @media(max-width:420px){.logo img{height:46px}header .wrap{padding-inline:24px}nav{font-size:15px;column-gap:12px}}
@@ -651,6 +653,9 @@ if(matchMedia('(hover:hover)').matches&&!RM){const glow=$('glow');let raf=0,ev=n
  document.addEventListener('pointerout',e=>{const c=e.target.closest&&e.target.closest('.cat');if(c&&!c.contains(e.relatedTarget))c.style.transform=''},true);
  const pic=document.querySelector('.hero .pic');if(pic)pic.parentElement.parentElement.style.setProperty('--px','0px')}
 }
+
+{const H=document.querySelector('header'),N=H.querySelector('nav'),W=H.querySelector('.wrap');const fit=()=>{if(!N||getComputedStyle(N).display=='none')return;H.classList.remove('two');if(getComputedStyle(N).flexWrap=='wrap')return;const r=[...W.children].map(e=>e.getBoundingClientRect());let o=N.scrollWidth>N.clientWidth+1;for(let i=0;i<r.length;i++)for(let j=i+1;j<r.length;j++){const a=r[i],b=r[j];if(a.width&&b.width&&a.left<b.right-1&&b.left<a.right-1&&a.top<b.bottom&&b.top<a.bottom)o=true}if(o)H.classList.add('two')};
+addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);addEventListener('load',fit);new MutationObserver(()=>requestAnimationFrame(fit)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});fit()}
 </script>
 </body>
 </html>
