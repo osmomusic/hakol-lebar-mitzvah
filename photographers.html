@@ -165,6 +165,7 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 @media(max-width:640px){header .wrap{padding:22px 30px 32px}nav{font-size:16px;column-gap:14px}nav a+a::before{content:none}nav a{padding:5px 0}.logo img{height:48px}.login{padding:0 12px;font-size:16px;min-height:42px}.fav{width:40px}.fav svg{width:26px;height:26px}}
 .burger{display:none!important}
 @media(max-width:420px){.logo img{height:46px}header .wrap{padding-inline:24px}nav{font-size:15px;column-gap:12px}}
+@media(max-width:640px){header::before,header::after{inset-inline:20px;height:4px}header::before{top:7px}header::after{bottom:7px}.orn{width:22px;height:26px}.orn.a,.orn.b{top:2px}.orn.c,.orn.d{bottom:2px}.orn.a,.orn.c{left:2px}.orn.b,.orn.d{right:2px}header .wrap,header.two .wrap{padding:15px 20px 13px;gap:6px;row-gap:2px}.logo img,header.two .logo img{height:36px}.acts{gap:6px}.tgl{min-width:34px;height:34px;padding:0 8px;font-size:12px;gap:4px}.tgl svg{width:15px;height:15px}.fav{width:32px;height:34px}.fav svg{width:22px;height:22px}.login,header.two .login{min-height:34px;padding:0 10px;font-size:14px;border-width:2px;border-radius:11px}nav,header.two nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;font-size:14.5px;column-gap:16px;padding-top:3px;-webkit-overflow-scrolling:touch}nav::-webkit-scrollbar{display:none}nav{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent);mask-image:linear-gradient(to left,#000 88%,transparent)}nav a,header.two nav a{padding:5px 0 6px;flex:none}}
 </style>
 <header><i class="orn a"></i><i class="orn b"></i><i class="orn c"></i><i class="orn d"></i><div class="wrap">
 <a class="logo" href="./" aria-label="הכל לבר מצווה - דף הבית"><img class="lg-l" src="img/logo-main.png" alt="הכל לבר מצווה"><img class="lg-d" src="img/logo-main-dark.png" alt="הכל לבר מצווה"></a>
@@ -172,6 +173,7 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 <div class="acts"><button class="fav" id="favBtn" aria-label="מועדפים"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><b id="favN">0</b></button>
 <button class="login" id="loginBtn">כניסה</button><button class="burger" id="burger" aria-label="תפריט">☰</button></div>
 </div></header>
+<script>{const f=location.pathname.split('/').pop()||'index.html',a=[...document.querySelectorAll('nav a')].find(x=>x.getAttribute('href')==f);if(a&&innerWidth<=640){const n=a.parentNode;n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-(n.clientWidth-a.offsetWidth)/2}}</script>
 
 <style>
 .hero{position:relative;background:linear-gradient(90deg,#fcf3e2 0%,#f7ead0 55%,#ecdcbc 100%);color:#0b1640;overflow:hidden}
