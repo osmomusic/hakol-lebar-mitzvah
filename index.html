@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl" data-page="home">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5GzelFr4t1pF/YF9yoewJ4jRb81+eJh6ooiJc/Wcf4Q=' 'sha256-DbJRq5oMOtYpCrgg09UUjyl2raK1Sf9SInh7FEKwFCc=' 'sha256-Of6bKLvA1oMSW7NbddQ/Dy7Sr6KRNXN7zPkkAKvcvhw=' 'sha256-TDrlIGTtJPCkfU0mqg1lQ4bvUYPArm6OG2AeUHzv9fo=' 'sha256-TGngJRULw26Yz/S3sF7fQJ005uPk2++JGrOFfBEOW1U='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5GzelFr4t1pF/YF9yoewJ4jRb81+eJh6ooiJc/Wcf4Q=' 'sha256-DbJRq5oMOtYpCrgg09UUjyl2raK1Sf9SInh7FEKwFCc=' 'sha256-Of6bKLvA1oMSW7NbddQ/Dy7Sr6KRNXN7zPkkAKvcvhw=' 'sha256-SXQriRiK53rePkmGOVRjl0UOUlAR3A/yY3ZgcIoP++E=' 'sha256-SnXZTsAFeE4q0bUr8YcHPCs0P6P0Z2BCFduMrPmT/qY=' 'sha256-TDrlIGTtJPCkfU0mqg1lQ4bvUYPArm6OG2AeUHzv9fo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -31,7 +31,7 @@
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#0b1640">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@500;700;900&family=Suez+One&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fcf3e2,#0b1638);--soft:light-dark(#f5e6c6,#0f1d4a);--card:light-dark(#fffaf0,#14255a);--ink:light-dark(#0b1640,#f3e7c8);--mute:light-dark(#5e5238,#cdbf9c);--blue:light-dark(#0f1d5a,#c9973a);--blue2:light-dark(#0f1d5a,#e3b960);--gold:light-dark(#b8862f,#e3b960);--line:light-dark(#e3c993,#2d3d78);--chip:light-dark(#f3e2bb,#22346f);--btxt:light-dark(#fcf3e2,#0b1638)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -205,6 +205,46 @@ html.a-links a{text-decoration:underline!important;text-underline-offset:3px;out
 html.a-font body,html.a-font body *{font-family:Arial,"Segoe UI",sans-serif!important;letter-spacing:.02em!important}
 html.a-stop *,html.a-stop *::before,html.a-stop *::after{animation:none!important;transition:none!important}html.a-stop #glow,html.a-stop .tstage .lt{display:none!important}
 </style>
+<style id="invcss">
+.pban[data-k=invite]{height:auto!important;aspect-ratio:1774/887;max-height:640px;background:#f7ecd6 url(img/invite-banner.jpg) center/contain no-repeat!important;cursor:pointer}
+.pban[data-k=invite]::after{display:none}
+.pban[data-k=invite] .wrap{position:absolute;inset:0;opacity:0}
+.pban[data-k=invite] h1,.pban[data-k=invite] .crumb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.iv-lead{font-size:19px;margin:-4px 0 18px}
+.iv-steps{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.iv-steps a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;background:var(--card);border:1.5px solid rgba(212,165,55,.45);text-decoration:none;color:inherit;font-weight:800}
+.iv-steps a:hover{border-color:#d4a537}.iv-steps b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e3b960,#b8862b);color:#0b1640;font-family:Outfit,sans-serif}
+.iv-steps li:last-child a{color:#1a8a46}
+.iv-app{display:grid;grid-template-columns:250px minmax(0,1fr) 340px;gap:22px;align-items:start}
+.iv-app h3{margin:0 0 12px;font-size:19px;font-weight:900}
+.iv-gal,.iv-form,.iv-prev{background:var(--card);border:1px solid rgba(212,165,55,.4);border-radius:22px;padding:16px;box-shadow:0 16px 40px -24px rgba(11,22,64,.35)}
+.iv-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.iv-thumbs button{padding:6px 6px 8px;border-radius:14px;border:2px solid transparent;background:rgba(212,165,55,.08);cursor:pointer;font:inherit;font-size:13px;font-weight:700;color:inherit;display:grid;gap:6px;transition:transform .2s,border-color .2s}
+.iv-thumbs button:hover{transform:translateY(-3px)}.iv-thumbs button[aria-checked=true]{border-color:#d4a537;background:rgba(212,165,55,.18)}
+.iv-thumbs canvas{width:100%;aspect-ratio:2/3;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.iv-prev{position:sticky;top:180px;text-align:center}
+#ivCv{width:100%;max-width:440px;aspect-ratio:2/3;border-radius:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.5);background:#fff}
+.iv-send{margin-top:16px;display:grid;gap:10px;max-width:440px;margin-inline:auto}
+.iv-wa{width:100%;justify-content:center;font-size:19px;padding:16px;display:flex;gap:10px;align-items:center}
+.iv-sec{display:grid;grid-template-columns:1fr 1fr;gap:10px}.iv-sec .btn{justify-content:center;font-size:15px;padding:12px 8px}
+.iv-hint{font-size:13px;color:#7a6b4c;margin:0;line-height:1.6}
+.iv-form{display:grid;gap:4px}.iv-form label,.iv-lbl{font-weight:700;font-size:14px;margin-top:8px}
+.iv-form input:not([type=range]):not([type=file]),.iv-form select{width:100%;padding:.62em .8em;border:1px solid #e4d3a8;border-radius:12px;background:#fffdf7;color:#0b1640;font:inherit;font-size:15px}
+.iv-form input[type=range]{width:100%;accent-color:#b8862b}
+.iv-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.iv-2 label{display:block}
+.iv-h{margin-top:18px!important;padding-top:14px;border-top:1px solid rgba(212,165,55,.35)}
+.iv-sw{display:flex;gap:10px;flex-wrap:wrap}.iv-sw button{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px #cdb98a;cursor:pointer}.iv-sw button[aria-checked=true]{box-shadow:0 0 0 3px #0b1640}
+.iv-photo{display:flex;gap:10px;flex-wrap:wrap}.iv-photo [hidden]{display:none!important}@media(min-width:1101px){#cgrid{grid-template-columns:repeat(7,minmax(0,1fr))}}@media(max-width:1100px){#cgrid .cat:last-child{grid-column:1/-1}#cgrid .cat:last-child img{aspect-ratio:2/1;object-fit:cover;object-position:left center}}.iv-photo .btn{font-size:14px;padding:10px 16px;cursor:pointer}
+.iv-reset{margin-top:14px;background:none;border:0;color:#9a6b12;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;justify-self:start}
+.iv-feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
+.iv-feat div{display:flex;align-items:center;gap:10px;padding:14px;border-radius:16px;background:var(--card);border:1px solid rgba(212,165,55,.35);font-weight:700;font-size:15px}
+.iv-feat b{display:grid;place-items:center;min-width:40px;height:40px;border-radius:50%;border:2px solid #d4a537;color:#0b1640;font-size:18px}
+[data-theme=dark] .iv-feat b{color:#e3b960}
+@media(max-width:1100px){.iv-app{grid-template-columns:220px minmax(0,1fr)}.iv-form{grid-column:1/-1}.iv-prev{position:static}}
+@media(max-width:700px){.iv-app{grid-template-columns:1fr}.iv-thumbs{grid-template-columns:repeat(3,1fr)}.iv-steps{grid-template-columns:1fr 1fr}.iv-feat{grid-template-columns:1fr 1fr}.iv-steps a{font-size:14px;padding:10px}}
+</style>
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://barmizvah.net/#org", "name": "הכל לבר מצווה", "url": "https://barmizvah.net/", "logo": "https://barmizvah.net/img/icon-512.png"}, {"@type": "WebSite", "@id": "https://barmizvah.net/#site", "name": "הכל לבר מצווה", "alternateName": "barmizvah.net", "url": "https://barmizvah.net/", "inLanguage": "he-IL", "publisher": {"@id": "https://barmizvah.net/#org"}}]}</script>
 </head>
 <body>
@@ -242,7 +282,7 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 <a class="skip" href="#content">דילוג לתוכן</a>
 <header><i class="orn a"></i><i class="orn b"></i><i class="orn c"></i><i class="orn d"></i><div class="wrap">
 <a class="logo" href="./" aria-label="הכל לבר מצווה - דף הבית"><img class="lg-l" src="img/logo-main.png" alt="הכל לבר מצווה"><img class="lg-d" src="img/logo-main-dark.png" alt="הכל לבר מצווה"><i class="lboy" aria-hidden="true"></i></a>
-<nav id="nav"><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="planning.html" class="navplan">תכנון ותקציב</a></nav>
+<nav id="nav"><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="invitations.html">הזמנות</a><a href="planning.html" class="navplan">תכנון ותקציב</a></nav>
 <div class="acts"><button class="fav" id="favBtn" aria-label="מועדפים"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><b id="favN">0</b></button>
 <button class="login" id="loginBtn">כניסה</button><button class="burger" id="burger" aria-label="תפריט">☰</button></div>
 </div></header>
@@ -269,7 +309,7 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 <svg class="swash" viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M2 11 Q150 -2 298 7" stroke="#c8962b" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
 <p>מהשיעור הראשון ועד לרחבת הריקודים</p>
 <form class="search" id="heroForm">
-<select class="sel" id="hCat" aria-label="מה מחפשים?"><option value="tutors">מה מחפשים? מורה פרטי</option><option value="parasha">מצא את הפרשה שלי</option><option value="syn">בית כנסת</option><option value="shop">תשמישי קדושה</option><option value="dj">דיג׳יי</option><option value="photo">צלמים</option><option value="halls">אולמות</option><option value="plan">תכנון ומחשבון עלויות</option></select>
+<select class="sel" id="hCat" aria-label="מה מחפשים?"><option value="tutors">מה מחפשים? מורה פרטי</option><option value="parasha">מצא את הפרשה שלי</option><option value="syn">בית כנסת</option><option value="shop">תשמישי קדושה</option><option value="dj">דיג׳יי</option><option value="photo">צלמים</option><option value="halls">אולמות</option><option value="invite">הזמנות לבר מצווה</option><option value="plan">תכנון ומחשבון עלויות</option></select>
 <select class="sel" id="hReg" aria-label="אזור"></select>
 <button class="btn" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>חיפוש</button>
 </form>
@@ -469,6 +509,38 @@ footer .s{color:var(--gold);font-weight:700}
 </div>
 </div></section>
 
+<section class="list" id="invite" data-view="invite" hidden><div class="wrap">
+<h2>מערכת הזמנות לבר מצווה</h2>
+<p class="iv-lead">יוצרים הזמנה אישית ומקצועית תוך דקות, ושולחים בקלות בוואטסאפ. הכל נשמר רק אצלכם במכשיר.</p>
+<ol class="iv-steps" aria-label="שלבי יצירת ההזמנה"><li><a href="#ivGalBox"><b>1</b>בחירת עיצוב</a></li><li><a href="#ivForm"><b>2</b>הוספת פרטים</a></li><li><a href="#ivPrevBox"><b>3</b>תצוגה מקדימה</a></li><li><a href="#ivSend"><b>4</b>שליחה בוואטסאפ</a></li></ol>
+<div class="iv-app" id="ivApp">
+ <div class="iv-gal" id="ivGalBox"><h3>בחרו עיצוב להזמנה</h3><div class="iv-thumbs" id="ivGal" role="radiogroup" aria-label="עיצובים"></div></div>
+ <div class="iv-prev" id="ivPrevBox"><h3>תצוגה מקדימה</h3><canvas id="ivCv" width="1080" height="1620" role="img" aria-label="תצוגה מקדימה של ההזמנה"></canvas>
+  <div class="iv-send" id="ivSend"><button type="button" class="btn wa iv-wa" id="ivWa"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>שליחה בוואטסאפ</button>
+  <div class="iv-sec"><button type="button" class="btn ghost" id="ivDl">הורדת תמונה</button><button type="button" class="btn ghost" id="ivCopy">העתקת טקסט ההזמנה</button></div>
+  <p class="iv-hint">בנייד: התמונה וטקסט ההזמנה נשלחים ישר לוואטסאפ. במחשב: התמונה יורדת למחשב, וחלון וואטסאפ נפתח עם טקסט ההזמנה. מצרפים את התמונה ושולחים.</p></div></div>
+ <form class="iv-form" id="ivForm" autocomplete="off"><h3>פרטי ההזמנה</h3>
+  <label for="ivIntro">שורת פתיחה</label><input id="ivIntro" maxlength="90">
+  <label for="ivName">שם חתן בר המצווה</label><input id="ivName" maxlength="30">
+  <label for="ivSub">שורה מתחת לשם (לא חובה)</label><input id="ivSub" maxlength="60" placeholder="לדוגמה: בן לאורית ויוסי">
+  <div class="iv-2"><div><label for="ivDate">תאריך האירוע</label><input id="ivDate" type="date"></div><div><label for="ivTime">שעה</label><input id="ivTime" type="time"></div></div>
+  <label for="ivHeb">תאריך עברי</label><input id="ivHeb" maxlength="40" placeholder="מתמלא אוטומטית לפי התאריך">
+  <label for="ivVenue">מקום האירוע</label><input id="ivVenue" maxlength="50">
+  <label for="ivAddr">כתובת</label><input id="ivAddr" maxlength="70">
+  <label for="ivExtra">שורה נוספת (לא חובה)</label><input id="ivExtra" maxlength="70" placeholder="לדוגמה: העלייה לתורה תתקיים בשבת פרשת ויחי">
+  <label for="ivClose">שורת סיום</label><input id="ivClose" maxlength="40">
+  <label for="ivFam">חתימה</label><input id="ivFam" maxlength="50" placeholder="לדוגמה: משפחת כהן">
+  <label for="ivRsvp">טלפון לאישור הגעה (לא חובה, יופיע רק בהודעה)</label><input id="ivRsvp" type="tel" maxlength="15" inputmode="tel">
+  <h3 class="iv-h">התאמה אישית</h3>
+  <label for="ivFont">גופן</label><select id="ivFont"><option value="Noto Sans Hebrew">מודרני נקי</option><option value="Frank Ruhl Libre">קלאסי ספרותי</option><option value="Suez One">חגיגי מודגש</option></select>
+  <span class="iv-lbl" id="ivAccL">צבע הדגשה</span><div class="iv-sw" id="ivAcc" role="radiogroup" aria-labelledby="ivAccL"></div>
+  <label for="ivSize">גודל השם</label><input id="ivSize" type="range" min="70" max="130" value="100">
+  <span class="iv-lbl">תמונה של חתן בר המצווה (לא חובה)</span><div class="iv-photo"><label class="btn ghost" for="ivPhoto">העלאת תמונה</label><input id="ivPhoto" type="file" accept="image/*" class="sr"><button type="button" class="btn ghost" id="ivPhotoX" hidden>הסרת התמונה</button></div>
+  <button type="button" class="iv-reset" id="ivReset">איפוס לברירת המחדל</button>
+ </form>
+</div>
+<div class="iv-feat"><div><b>✎</b>עריכת פרטים בקלות</div><div><b>▦</b>מבחר עיצובים</div><div><b>⚙</b>התאמה אישית מלאה</div><div><b>✓</b>מאובטח ופרטי: שום דבר לא נשלח לשרת</div></div>
+</div></section>
 <section class="list legal" id="privacy" data-view="privacy" hidden><div class="wrap"><h2>מדיניות פרטיות</h2><div class="lg-doc">
 <p class="lg-upd">עדכון אחרון: 17 בדצמבר 2026</p>
 
@@ -561,7 +633,7 @@ footer .s{color:var(--gold);font-weight:700}
 </div></div></section>
 <footer><div class="wrap">
 <div class="fg"><div><h3>הכל לבר מצווה</h3><p class="s">מהשיעור הראשון ועד לרחבת הריקודים</p><p>כל הספקים לבר המצווה במקום אחד: מורים, בתי כנסת, תשמישי קדושה, דיג׳יי, צלמים ואולמות בכל הארץ.</p></div>
-<div><h3>קטגוריות</h3><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="planning.html">תכנון האירוע ומחשבון עלויות</a></div>
+<div><h3>קטגוריות</h3><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="invitations.html">הזמנות לבר מצווה</a><a href="planning.html">תכנון האירוע ומחשבון עלויות</a></div>
 <div><h3>לספקים</h3><a href="#" id="joinLink">הצטרפות כספק</a><a href="#" id="contactLink">צור קשר</a></div>
 <div><h3>מידע ומדיניות</h3><a href="terms.html">תנאי שימוש</a><a href="privacy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a></div></div>
 <div class="copy">© 2026 הכל לבר מצווה · כל הזכויות שמורות · <a href="terms.html">תנאי שימוש</a> · <a href="privacy.html">פרטיות</a> · <a href="accessibility.html">נגישות</a> · פותח על ידי Osmo Softwares</div>
@@ -574,7 +646,7 @@ footer .s{color:var(--gold);font-weight:700}
 {
 const AREAS=[["צפון", ["גליל עליון וגולן", "גליל מערבי ועכו", "טבריה והכנרת", "העמקים"]], ["חיפה והקריות", ["חיפה", "הקריות", "חוף הכרמל וזכרון יעקב"]], ["השרון", ["חדרה והסביבה", "נתניה והסביבה", "השרון"]], ["מרכז", ["תל אביב-יפו", "גוש דן", "פתח תקווה והסביבה", "בקעת אונו", "ראשון לציון והסביבה", "רחובות והשפלה", "מודיעין, לוד ורמלה"]], ["ירושלים", ["ירושלים", "סביבת ירושלים", "בית שמש"]], ["יהודה ושומרון", ["בנימין ושומרון", "גוש עציון וביתר"]], ["דרום", ["אשדוד", "אשקלון והסביבה", "שדרות, נתיבות ואופקים", "באר שבע והסביבה", "הנגב וים המלח", "אילת והערבה"]]];
 const SITE='https://barmizvah.net/';
-const FILE={"home": "./", "tutors": "tutors.html", "parasha": "parasha.html", "syn": "synagogues.html", "shop": "judaica.html", "dj": "dj.html", "photo": "photographers.html", "halls": "venues.html", "plan": "planning.html", "privacy": "privacy.html", "access": "accessibility.html", "terms": "terms.html"};const PAGE=document.documentElement.dataset.page||'home';const U=k=>FILE[k]||'./';const GO=k=>{try{sessionStorage.setItem('bm-st',JSON.stringify(st))}catch(e){}location.href=U(k)};
+const FILE={"home": "./", "tutors": "tutors.html", "parasha": "parasha.html", "syn": "synagogues.html", "shop": "judaica.html", "dj": "dj.html", "photo": "photographers.html", "halls": "venues.html", "plan": "planning.html", "invite": "invitations.html", "privacy": "privacy.html", "access": "accessibility.html", "terms": "terms.html"};const PAGE=document.documentElement.dataset.page||'home';const U=k=>FILE[k]||'./';const GO=k=>{try{sessionStorage.setItem('bm-st',JSON.stringify(st))}catch(e){}location.href=U(k)};
 const R=["כל הארץ",...AREAS.flatMap(a=>a[1])];
 const inR=(v,r)=>r.startsWith('a:')?(AREAS.find(a=>a[0]==r.slice(2))?.[1]||[]).includes(v):v==r;
 const reg=i=>R[i];
@@ -598,7 +670,7 @@ const heart=k=>`<button class="heart pl" data-plan="${k}" aria-label="הוספה
 const ini=n=>n.replace(/^(הרב|DJ)\s/,'').trim()[0];
 const none='<p class="empty">לא נמצאו תוצאות. נסו אזור אחר או הסירו סינון.</p>';
 
-const cats=[['tutors','tutor','מורה פרטי','הכנה לבר מצווה'],['syn','syn-card.jpg','בתי כנסת','עלייה לתורה'],['shop','shop-card.jpg','תשמישי קדושה','תפילין, כיפה וטלית'],['dj','dj-card.jpg','דיג׳יי','מוזיקה לאירוע'],['photo','photo-card.jpg','צלמים','סטילס ווידאו'],['halls','hall-card.jpg','אולמות','אולמות וגני אירועים']];
+const cats=[['tutors','tutor','מורה פרטי','הכנה לבר מצווה'],['syn','syn-card.jpg','בתי כנסת','עלייה לתורה'],['shop','shop-card.jpg','תשמישי קדושה','תפילין, כיפה וטלית'],['dj','dj-card.jpg','דיג׳יי','מוזיקה לאירוע'],['photo','photo-card.jpg','צלמים','סטילס ווידאו'],['halls','hall-card.jpg','אולמות','אולמות וגני אירועים'],['invite','invite-card.jpg','הזמנות','עיצוב ושליחה']];
 $('cgrid').innerHTML=cats.map(([id,img,t,s])=>`<a class="cat" href="${U(id)}"><img src="img/${img.includes('.')?img:img+'.jpg'}" alt="${t}" loading="lazy"><div><span><h3>${t}</h3><small>${s}</small></span><i>←</i></div></a>`).join('');
 
 function render(){
@@ -668,7 +740,7 @@ $('contactLink').onclick=e=>{e.preventDefault();open(`<h3>צור קשר</h3><p s
 box.addEventListener('submit',e=>{if(e.target.id!='cf')return;e.preventDefault();e.stopImmediatePropagation();const t=`שלום, הגעתי מאתר הכל לבר מצווה.\nשם: ${$('cName').value}\n${$('cMsg').value}`;window.open('https://wa.me/972546615619?text='+encodeURIComponent(t),'_blank','noopener');close()},true);
 $('burger').onclick=()=>$('nav').classList.toggle('open');
 $('nav').onclick=e=>{if(e.target.tagName=='A')$('nav').classList.remove('open')};
-const P={plan:['תכנון ותקציב','plan-banner.jpg'],tutors:['מורים פרטיים','tutor-banner.jpg'],parasha:['מצא את הפרשה','par-banner.jpg'],syn:['בתי כנסת','syn-banner.jpg'],shop:['תשמישי קדושה','shop-banner.jpg'],dj:['דיג׳יי','dj-banner.jpg'],photo:['צלמים','photo-banner.jpg'],halls:['אולמות','hall-banner.jpg'],privacy:['מדיניות פרטיות','skyline.jpg'],access:['הצהרת נגישות','skyline.jpg'],terms:['תנאי שימוש','skyline.jpg']};const LEG=['privacy','access','terms'];
+const P={plan:['תכנון ותקציב','plan-banner.jpg'],tutors:['מורים פרטיים','tutor-banner.jpg'],parasha:['מצא את הפרשה','par-banner.jpg'],syn:['בתי כנסת','syn-banner.jpg'],shop:['תשמישי קדושה','shop-banner.jpg'],dj:['דיג׳יי','dj-banner.jpg'],photo:['צלמים','photo-banner.jpg'],halls:['אולמות','hall-banner.jpg'],invite:['הזמנות','invite-banner.jpg'],privacy:['מדיניות פרטיות','skyline.jpg'],access:['הצהרת נגישות','skyline.jpg'],terms:['תנאי שימוש','skyline.jpg']};const LEG=['privacy','access','terms'];
 for(const k in P){const sec=$(k),w=sec.querySelector('.wrap');const h2=w.querySelector('h2');sec.insertAdjacentHTML('afterbegin',`<div class="pban" data-k="${k}" style="background-image:url(img/${P[k][1].includes('.')?P[k][1]:P[k][1]+'.jpg'})"><div class="wrap"><div class="crumb"><a href="./">דף הבית</a> › ${P[k][0]}</div><h1>${k=='parasha'?h2.textContent.replace('שלי','<span style="color:#e3b960">שלי</span>'):h2.textContent}</h1></div></div>`);h2.remove();
  w.insertAdjacentHTML('beforeend',`<div class="more">${Object.keys(P).filter(x=>x!=k&&!LEG.includes(x)).map(x=>`<a href="${U(x)}">${P[x][0]} ←</a>`).join('')}</div>`)}
 function route(){const h=location.hash.slice(1),pr=/^p-\d+$/.test(h);if(PAGE=='home'&&(P[h]||pr)){location.replace(U(pr?'shop':h)+(pr?'#'+h:''));return}const v=PAGE;
@@ -685,7 +757,7 @@ const STEPS=[
 ['photo',8,'בחירת צלם','סטילס, וידאו, מגנטים ותפילין בכותל.','photo'],
 ['syn',5,'תיאום בית כנסת','עלייה לתורה בשני, בחמישי או בשבת, וקידוש.','syn'],
 ['tefillin',4,'הזמנת תפילין וטלית','כדאי להזמין מוקדם כדי שיהיה זמן לבדיקה.','shop'],
-['inv',3,'הזמנות לאורחים','עיצוב, הדפסה או הזמנה דיגיטלית.',''],
+['inv',3,'הזמנות לאורחים','עיצוב הזמנה דיגיטלית ושליחה בוואטסאפ.','invite'],
 ['wear',2,'התחלת הנחת תפילין','לפי המנהג, בדרך כלל חודש או חודשיים לפני.',''],
 ['rsvp',1,'אישורי הגעה וסידורי הושבה','מספר סופי לאולם ולקייטרינג.',''],
 ['kip',1,'כיפות ומזכרות לאורחים','כיפות עם שם ותאריך.','shop'],
@@ -860,5 +932,86 @@ if(L){const burst=()=>{if(RM)return;const b=L.querySelector('.lboy').getBounding
  document.addEventListener('click',e=>{const c=e.target.closest('[data-contact],[data-join]');if(!c)return;e.preventDefault();$(c.hasAttribute('data-join')?'joinLink':'contactLink').click()});
 }
 </script>
+<script>
+{const $=i=>document.getElementById(i),cv=$('ivCv');
+if(cv){let ctx=cv.getContext('2d');const W=1080,H=1620,K='bm-inv';
+const ACC=[['#b8862b','זהב'],['#1f3fa8','כחול'],['#8a8f98','כסף'],['#7a1f3d','בורדו'],['#1f6b4a','ירוק']];
+const TPL=[
+ {id:'parch',n:'קלף זהב',bg:['#fffaf0','#f1dfb4'],ink:'#0b1640',acc:'#b8862b',frame:1,sky:1},
+ {id:'navy',n:'כחול מלכותי',bg:['#16307a','#070f33'],ink:'#f7e9c4',acc:'#e3b960',frame:1,stars:1,dark:1},
+ {id:'jlm',n:'ירושלים',bg:['#ffffff','#e9effa'],ink:'#13265c',acc:'#1f3fa8',frame:1,sky:1,stripes:1},
+ {id:'tallit',n:'טלית',bg:['#fffefa','#f3efe3'],ink:'#13265c',acc:'#1f3fa8',tallit:1},
+ {id:'night',n:'לילה זהוב',bg:['#2b2110','#0d0b08'],ink:'#fbe7b0',acc:'#d4a537',frame:1,sparkle:1,dark:1},
+ {id:'modern',n:'מודרני',bg:['#ffffff','#f7f7f5'],ink:'#111827',acc:'#c8962b',line:1}];
+const DEF={tpl:'parch',acc:'',font:'Noto Sans Hebrew',size:100,f:{ivIntro:'הנכם מוזמנים לחגוג עימנו את בר המצווה של',ivName:'דניאל',ivSub:'',ivDate:'',ivTime:'19:30',ivHeb:'',ivVenue:'אולם האירועים',ivAddr:'',ivExtra:'',ivClose:'נשמח לראותכם!',ivFam:'',ivRsvp:''}};
+const FIELDS=Object.keys(DEF.f);let S=JSON.parse(JSON.stringify(DEF)),photo=null,hebAuto=true;
+try{const o=JSON.parse(localStorage.getItem(K)||'null');if(o&&typeof o=='object'){if(TPL.some(t=>t.id==o.tpl))S.tpl=o.tpl;if(ACC.some(a=>a[0]==o.acc))S.acc=o.acc;if(['Noto Sans Hebrew','Frank Ruhl Libre','Suez One'].includes(o.font))S.font=o.font;S.size=Math.min(130,Math.max(70,+o.size||100));if(o.f&&typeof o.f=='object')for(const k of FIELDS)if(typeof o.f[k]=='string')S.f[k]=o.f[k].slice(0,90);hebAuto=!S.f.ivHeb}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const sky=new Image();sky.src='img/skyline.jpg';sky.onload=()=>redraw();
+const DAYS=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+const gdate=v=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return'';const [y,m,d]=v.split('-').map(Number),dt=new Date(y,m-1,d);return `יום ${DAYS[dt.getDay()]}, ${d}.${m}.${y}`};
+let HC=window.hebcal;const loadHC=()=>HC?Promise.resolve(HC):new Promise(ok=>{const s=document.createElement('script');s.src='js/hebcal.min.js';s.onload=()=>ok(HC=window.hebcal);s.onerror=()=>ok(null);document.head.appendChild(s)});
+const hebOf=async v=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return'';const h=await loadHC();if(!h)return'';try{const [y,m,d]=v.split('-').map(Number);return new h.HDate(new Date(y,m-1,d)).renderGematriya(true)}catch(e){return''}};
+const star=(x,y,r,c,lw)=>{ctx.save();ctx.strokeStyle=c;ctx.lineWidth=lw;ctx.lineJoin='round';for(const a of [-Math.PI/2,Math.PI/2]){ctx.beginPath();for(let i=0;i<3;i++){const t=a+i*2*Math.PI/3;ctx[i?'lineTo':'moveTo'](x+r*Math.cos(t),y+r*Math.sin(t))}ctx.closePath();ctx.stroke()}ctx.restore()};
+const orn=(x,y,w,c)=>{ctx.save();ctx.strokeStyle=c;ctx.fillStyle=c;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x-w/2,y);ctx.quadraticCurveTo(x-w/4,y-10,x-24,y);ctx.moveTo(x+w/2,y);ctx.quadraticCurveTo(x+w/4,y-10,x+24,y);ctx.stroke();ctx.beginPath();ctx.moveTo(x,y-12);ctx.lineTo(x+12,y);ctx.lineTo(x,y+12);ctx.lineTo(x-12,y);ctx.closePath();ctx.fill();ctx.restore()};
+const corner=(x,y,sx,sy,c)=>{ctx.save();ctx.translate(x,y);ctx.scale(sx,sy);ctx.strokeStyle=c;ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(0,90);ctx.bezierCurveTo(0,30,30,0,90,0);ctx.moveTo(18,70);ctx.bezierCurveTo(22,40,40,22,70,18);ctx.stroke();ctx.beginPath();ctx.arc(30,30,9,0,7);ctx.fillStyle=c;ctx.fill();ctx.restore()};
+let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+function wrap(t,maxW){const w=t.split(/\s+/);const L=[];let c='';for(const x of w){const n=c?c+' '+x:x;if(ctx.measureText(n).width>maxW&&c){L.push(c);c=x}else c=n}if(c)L.push(c);return L}
+
+
+function renderTo(X,T,thumb){const c=X;const A=S.acc||T.acc,F=S.f,font=S.font;
+ const gr=c.createLinearGradient(0,0,0,H);gr.addColorStop(0,T.bg[0]);gr.addColorStop(1,T.bg[1]);c.fillStyle=gr;c.fillRect(0,0,W,H);
+ const _ctx=ctx;ctx=c;
+ if(T.stars||T.sparkle){seed=T.stars?3:11;for(let i=0;i<(T.sparkle?120:70);i++){c.globalAlpha=.25+rnd()*.6;c.fillStyle=T.sparkle?A:'#fff';const r=rnd()*(T.sparkle?4:2.4)+.6;c.beginPath();c.arc(rnd()*W,rnd()*H*.85,r,0,7);c.fill()}c.globalAlpha=1}
+ if(T.tallit||T.stripes){const band=(y,h)=>{c.fillStyle=A;c.globalAlpha=T.tallit?.95:.8;c.fillRect(0,y,W,h);c.globalAlpha=1};if(T.tallit){for(const y0 of [70,H-190]){band(y0,26);band(y0+46,12);band(y0+76,26)}}else{band(H-120,18);band(H-86,8);band(H-66,18)}}
+ if(T.sky&&sky.complete&&sky.naturalWidth){c.save();c.globalAlpha=T.dark?.25:.55;c.globalCompositeOperation=T.dark?'screen':'multiply';const h=W*sky.naturalHeight/sky.naturalWidth;c.drawImage(sky,0,H-(T.stripes?140:40)-h,W,h);c.restore()}
+ if(T.frame){c.strokeStyle=A;c.lineWidth=5;c.strokeRect(40,40,W-80,H-80);c.lineWidth=2;c.strokeRect(58,58,W-116,H-116);for(const [x,y,a,b] of [[58,58,1,1],[W-58,58,-1,1],[58,H-58,1,-1],[W-58,H-58,-1,-1]])corner(x,y,a,b,A)}
+ if(T.line){c.fillStyle=A;c.fillRect(W/2-160,70,320,6);c.fillRect(W/2-160,H-76,320,6)}
+ // layout
+ c.direction='rtl';c.textAlign='center';c.textBaseline='alphabetic';
+ const items=[];const add=(t,sz,wt,col,gap,mw)=>{if(t&&t.trim())items.push({t:t.trim(),sz,wt,col,gap,mw:mw||W-240})};
+ let y0=T.tallit?260:150;star(W/2,y0+10,58,A,7);y0+=110;
+ const ph=photo&&!thumb?1:photo?1:0;
+ const ns=S.size/100;
+ add(F.ivIntro,50,500,T.ink,18);add(F.ivName,190*ns,900,A,30,W-160);add(F.ivSub,44,600,T.ink,10);
+ items.push({orn:1,gap:30});
+ add(gdate(F.ivDate),48,700,T.ink,8);add(F.ivHeb,42,600,T.ink,16);add(F.ivTime?`בשעה ${F.ivTime}`:'',46,600,T.ink,16);add(F.ivVenue,50,800,T.ink,14);add(F.ivAddr,40,500,T.ink,14);add(F.ivExtra,38,500,T.ink,14);
+ items.push({orn:1,gap:24});add(F.ivClose,56,800,A,16);add(F.ivFam,44,700,T.ink,10);
+ const avail=H-(T.tallit?300:T.sky?300:170)-y0-(ph?300:0);
+ const measure=k=>{let h=0;for(const it of items){if(it.orn){h+=it.gap*2*k;continue}c.font=`${it.wt} ${it.sz*k}px "${font}", "Noto Sans Hebrew", sans-serif`;it.lines=wrap(it.t,it.mw);h+=it.lines.length*it.sz*k*1.22+it.gap*k}return h};
+ let k=1.5,h=measure(k);while(h>avail&&k>.5){k-=.04;h=measure(k)}
+ const ex=Math.min(56,Math.max(0,(avail-h)/(items.length+1)));let y=y0+ex+Math.max(0,(avail-h-ex*(items.length+1))/2);
+ if(ph){const r=130,cx=W/2,cy=y+r+10;c.save();c.beginPath();c.arc(cx,cy,r,0,7);c.clip();const s2=Math.max(2*r/photo.width,2*r/photo.height);c.drawImage(photo,cx-photo.width*s2/2,cy-photo.height*s2/2,photo.width*s2,photo.height*s2);c.restore();c.strokeStyle=A;c.lineWidth=8;c.beginPath();c.arc(cx,cy,r+4,0,7);c.stroke();y+=2*r+60}
+ for(const it of items){if(it.orn){y+=it.gap*k+ex/2;orn(W/2,y,320,A);y+=it.gap*k+ex/2;continue}c.font=`${it.wt} ${it.sz*k}px "${font}", "Noto Sans Hebrew", sans-serif`;c.fillStyle=it.col;for(const l of it.lines){y+=it.sz*k;c.fillText(l,W/2,y);y+=it.sz*k*.22}y+=it.gap*k+ex}
+ ctx=_ctx}
+let tmr;const redraw=()=>{renderTo(ctx,TPL.find(t=>t.id==S.tpl)||TPL[0]);clearTimeout(tmr);tmr=setTimeout(thumbs,150)};
+const gal=$('ivGal');gal.innerHTML=TPL.map(t=>`<button type="button" role="radio" data-t="${t.id}" aria-checked="false"><canvas width="216" height="324" aria-hidden="true"></canvas>${t.n}</button>`).join('');
+function thumbs(){gal.querySelectorAll('button').forEach(b=>{const T=TPL.find(t=>t.id==b.dataset.t);const C=b.querySelector('canvas'),X=C.getContext('2d');X.setTransform(C.width/W,0,0,C.width/W,0,0);renderTo(X,T,1);b.setAttribute('aria-checked',S.tpl==T.id)})}
+gal.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;S.tpl=b.dataset.t;S.acc='';syncSw();save();redraw()});
+const sw=$('ivAcc');sw.innerHTML=ACC.map(([c,n])=>`<button type="button" role="radio" data-c="${c}" aria-label="${n}" title="${n}" style="background:${c}" aria-checked="false"></button>`).join('');
+const syncSw=()=>sw.querySelectorAll('button').forEach(b=>b.setAttribute('aria-checked',b.dataset.c==(S.acc||TPL.find(t=>t.id==S.tpl).acc)));
+sw.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;S.acc=b.dataset.c;syncSw();save();redraw()});
+const fill=()=>{for(const k of FIELDS)$(k).value=S.f[k];$('ivFont').value=S.font;$('ivSize').value=S.size;syncSw()};
+$('ivForm').addEventListener('input',async e=>{const id=e.target.id;if(FIELDS.includes(id)){S.f[id]=e.target.value.slice(0,90);if(id=='ivHeb')hebAuto=!e.target.value;if(id=='ivDate'&&hebAuto){S.f.ivHeb=await hebOf(S.f.ivDate);$('ivHeb').value=S.f.ivHeb}}else if(id=='ivFont'){S.font=e.target.value;await fontReady()}else if(id=='ivSize')S.size=+e.target.value;save();redraw()});
+$('ivForm').addEventListener('submit',e=>e.preventDefault());
+const fontReady=()=>document.fonts?Promise.all([`900 80px "${S.font}"`,`700 40px "${S.font}"`,`500 40px "${S.font}"`].map(f=>document.fonts.load(f,'אבג').catch(()=>{}))):Promise.resolve();
+$('ivPhoto').addEventListener('change',e=>{const f=e.target.files[0];if(!f||!/^image\//.test(f.type)||f.size>15e6)return;const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{photo=im;$('ivPhotoX').hidden=false;redraw()};im.src=u});
+$('ivPhotoX').onclick=()=>{photo=null;$('ivPhoto').value='';$('ivPhotoX').hidden=true;redraw()};
+$('ivReset').onclick=()=>{S=JSON.parse(JSON.stringify(DEF));hebAuto=true;fill();save();fontReady().then(redraw)};
+const msg=()=>{const F=S.f,nav=[F.ivVenue,F.ivAddr].filter(Boolean).join(', ');return [`🎉 ${F.ivIntro||'הנכם מוזמנים לבר המצווה של'} ${F.ivName}`,F.ivSub,gdate(F.ivDate)?`📅 ${gdate(F.ivDate)}${F.ivHeb?` (${F.ivHeb})`:''}`:'',F.ivTime?`🕢 בשעה ${F.ivTime}`:'',nav?`📍 ${nav}`:'',nav?`🚗 ניווט: https://waze.com/ul?q=${encodeURIComponent(nav)}&navigate=yes`:'',F.ivExtra,F.ivRsvp?`✍️ לאישור הגעה: ${F.ivRsvp}`:'',[F.ivClose,F.ivFam].filter(Boolean).join(' ')].filter(Boolean).join('\n')};
+const blob=()=>new Promise(r=>cv.toBlob(r,'image/jpeg',.92));const fname=()=>`הזמנה לבר המצווה של ${(S.f.ivName||'').replace(/[\\/:*?"<>|]/g,'').slice(0,30)||'בר מצווה'}.jpg`;
+const dl=async()=>{const b=await blob(),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=fname();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)};
+const toast=t=>{const e=$('toast');if(!e)return;e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2600)};
+$('ivDl').onclick=()=>{dl();toast('התמונה ירדה למכשיר')};
+$('ivCopy').onclick=async()=>{try{await navigator.clipboard.writeText(msg());toast('טקסט ההזמנה הועתק')}catch(e){toast('לא הצלחנו להעתיק')}};
+$('ivWa').onclick=async()=>{const b=await blob();const file=new File([b],fname(),{type:'image/jpeg'});const text=msg();
+ if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text});return}catch(e){if(e&&e.name=='AbortError')return}}
+ await dl();window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener');toast('התמונה ירדה למכשיר. צרפו אותה להודעה בוואטסאפ')};
+const pb=document.querySelector('.pban[data-k=invite]');if(pb){pb.setAttribute('role','link');pb.tabIndex=0;pb.setAttribute('aria-label','התחילו לעצב הזמנה');const go=()=>$('ivApp').scrollIntoView({behavior:'smooth',block:'start'});pb.onclick=go;pb.onkeydown=e=>{if(e.key=='Enter')go()}}
+fill();if(S.f.ivDate&&hebAuto)hebOf(S.f.ivDate).then(v=>{S.f.ivHeb=v;$('ivHeb').value=v;redraw()});
+redraw();fontReady().then(redraw);document.fonts&&document.fonts.ready.then(redraw);
+}}
+</script>
+
 </body>
 </html>
