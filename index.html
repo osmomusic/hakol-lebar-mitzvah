@@ -160,7 +160,7 @@ nav a:first-child[aria-current=page]::after{width:calc(100% - 8px)}
 .tel{text-decoration:none;font-size:17px;white-space:nowrap}.it .bot{flex-wrap:wrap;gap:8px}.it .bot>span{white-space:nowrap;margin-inline-start:auto;display:flex;gap:6px}.it .bot>span .heart{margin:0;width:42px}.price{font-weight:800;color:var(--blue2);font-size:18px}
 .sm{min-height:44px;padding:0 16px;font-size:15px}
 .heart{background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;color:var(--ink);font-size:18px}
-.heart[aria-pressed=true]{color:#d22;border-color:#d22}.maplink{display:inline-grid;place-items:center;text-decoration:none;margin-inline-end:6px;font-size:20px;vertical-align:top}.heart.pl{font-weight:900;font-size:22px;color:var(--gold);margin-inline-end:6px}
+.heart[aria-pressed=true]{color:#d22;border-color:#d22}.maplink{display:inline-grid;place-items:center;text-decoration:none;margin-inline-end:6px;font-size:20px;vertical-align:top}.wa{background:#1f8f4e;color:#fff;text-decoration:none;flex:1}.wa:hover{filter:brightness(1.1)}.heart.pl{font-weight:900;font-size:22px;color:var(--gold);margin-inline-end:6px}
 .empty{grid-column:1/-1;text-align:center;padding:30px;color:var(--mute)}
 .note{font-size:13px;color:var(--mute);margin-top:14px}
 .prod{padding:0;overflow:hidden}.prod .ph{aspect-ratio:4/3;background:var(--chip) center/cover;display:grid;place-items:center}.prod .b{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
@@ -174,7 +174,7 @@ nav a:first-child[aria-current=page]::after{width:calc(100% - 8px)}
 <p class="m" id="synCount" style="margin:-8px 0 12px"></p><div class="grid" id="g-syn"></div></div></section>
 
 <section class="list" id="shop" data-view="shop" hidden><div class="wrap">
-<div class="lh"><div><h2>תשמישי קדושה</h2><p>תפילין, כיפות וטליתות, עם משלוח עד הבית.</p></div><div class="filt"><select class="sel" id="shopCat" aria-label="קטגוריה"><option value="">כל המוצרים</option><option>תפילין</option><option>טליתות</option><option>כיפות</option></select><button class="btn sm" id="cartBtn">🛒 סל (<span id="cartN">0</span>)</button></div></div>
+<div class="lh"><div><h2>תשמישי קדושה</h2><p>תפילין, כיפות וטליתות. לקבלת הצעת מחיר שלחו הודעת וואטסאפ להרב מעיין, בית חב״ד קריית ביאליק: <a href="https://wa.me/972548077049" target="_blank" rel="noopener" dir="ltr" style="color:var(--blue2);font-weight:700">054-807-7049</a></p></div><div class="filt"><select class="sel" id="shopCat" aria-label="קטגוריה"><option value="">כל המוצרים</option><option>תפילין</option><option>טליתות</option><option>כיפות</option></select></div></div>
 <div class="grid" id="g-shop"></div><p class="note">מוצרים ומחירים לדוגמה</p></div></section>
 
 <section class="list" id="dj" data-view="dj" hidden><div class="wrap">
@@ -265,6 +265,7 @@ footer .s{color:var(--gold);font-weight:700}
 <script>
 {
 const AREAS=[["צפון", ["גליל עליון וגולן", "גליל מערבי ועכו", "טבריה והכנרת", "העמקים"]], ["חיפה והקריות", ["חיפה", "הקריות", "חוף הכרמל וזכרון יעקב"]], ["השרון", ["חדרה והסביבה", "נתניה והסביבה", "השרון"]], ["מרכז", ["תל אביב-יפו", "גוש דן", "פתח תקווה והסביבה", "בקעת אונו", "ראשון לציון והסביבה", "רחובות והשפלה", "מודיעין, לוד ורמלה"]], ["ירושלים", ["ירושלים", "סביבת ירושלים", "בית שמש"]], ["יהודה ושומרון", ["בנימין ושומרון", "גוש עציון וביתר"]], ["דרום", ["אשדוד", "אשקלון והסביבה", "שדרות, נתיבות ואופקים", "באר שבע והסביבה", "הנגב וים המלח", "אילת והערבה"]]];
+const SITE='https://osmomusic.github.io/hakol-lebar-mitzvah/';
 const R=["כל הארץ",...AREAS.flatMap(a=>a[1])];
 const inR=(v,r)=>r.startsWith('a:')?(AREAS.find(a=>a[0]==r.slice(2))?.[1]||[]).includes(v):v==r;
 const reg=i=>R[i];
@@ -299,7 +300,7 @@ function render(){
  $('synCount').textContent=`${y.length} תוצאות`;{const l=$('synLoc');if(l){const v=st.syn.n?'c:'+st.syn.n:st.syn.r?'r:'+st.syn.r:'';if(l.value!==v)l.value=v}}
  const s=D.shop.filter(x=>!st.shop.c||x[1]==st.shop.c);
  const ic={'תפילין':'p-tefillin','טליתות':'p-tallit','כיפות':'p-kippa'};
- $('g-shop').innerHTML=s.map(x=>`<div class="it prod"><div class="ph" style="background-image:url(img/${ic[x[1]]}.jpg)"></div><div class="b"><div class="m">${x[1]}</div><h4>${x[0]}</h4><div class="m">${x[3]}</div><div class="bot"><span class="price">${x[2]}</span><button class="btn sm" data-add="${x[0]}">הוספה לסל</button></div></div></div>`).join('');
+ $('g-shop').innerHTML=s.map(x=>{const i=D.shop.indexOf(x),u=SITE+'#p-'+(i+1),t=`שלום הרב מעיין, אשמח לקבל הצעת מחיר על: ${x[0]} (${x[1]}).\nקישור למוצר: ${u}`;return `<div class="it prod" id="p-${i+1}"><div class="ph" style="background-image:url(img/${ic[x[1]]}.jpg)"></div><div class="b"><div class="m">${x[1]}</div><h4>${x[0]}</h4><div class="m">${x[3]}</div><div class="bot"><a class="btn sm wa" href="https://wa.me/972548077049?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">לקבלת הצעת מחיר בוואטסאפ</a></div></div></div>`}).join('');
  const d=D.dj.filter(x=>(!st.dj.r||inR(x[1],st.dj.r))&&(!st.dj.gender||x[2]==st.dj.gender)&&(!st.dj.style||x[3].includes(st.dj.style)));
  $('g-dj').innerHTML=d.map(x=>`<div class="it"><div class="top"><div class="av">🎧</div><div><h4>${x[0]}</h4><div class="m">📍 ${x[1]} · ${x[2]}</div></div></div><div class="tags">${x[3].map(g=>`<span>${g}</span>`).join('')}</div><div class="bot"><span class="price">${x[4]}</span><span>${heart('d'+x[0])}<button class="btn sm" data-ask="${x[0]}">בדיקת זמינות</button></span></div></div>`).join('')||none;
  const p=D.photo.filter(x=>(!st.photo.r||inR(x[1],st.photo.r))&&(!st.photo.t||x[2].includes(st.photo.t)));
@@ -340,7 +341,7 @@ document.body.addEventListener('click',e=>{
  const ad=e.target.closest('[data-add]');if(ad){cart.push(D.shop.find(x=>x[0]==ad.dataset.add));$('cartN').textContent=cart.length;toast('נוסף לסל');}
 });
 const num=s=>+s.replace(/[^\d]/g,'');
-$('cartBtn').onclick=()=>{const sum=cart.reduce((a,x)=>a+num(x[2]),0);open(`<h3>סל הקניות</h3>${cart.length?cart.map((x,i)=>`<div class="cl"><span>${x[0]}</span><span>${x[2]} <button class="heart" data-rm="${i}" aria-label="הסרה">✕</button></span></div>`).join('')+`<div class="cl"><b>סה״כ</b><b>₪${sum.toLocaleString('he-IL')}</b></div><div class="acts2"><button class="btn" id="pay">להזמנה</button><button class="x">המשך קנייה</button></div>`:'<p>הסל ריק.</p><button class="x">סגירה</button>'}`)};
+if($('cartBtn'))$('cartBtn').onclick=()=>{const sum=cart.reduce((a,x)=>a+num(x[2]),0);open(`<h3>סל הקניות</h3>${cart.length?cart.map((x,i)=>`<div class="cl"><span>${x[0]}</span><span>${x[2]} <button class="heart" data-rm="${i}" aria-label="הסרה">✕</button></span></div>`).join('')+`<div class="cl"><b>סה״כ</b><b>₪${sum.toLocaleString('he-IL')}</b></div><div class="acts2"><button class="btn" id="pay">להזמנה</button><button class="x">המשך קנייה</button></div>`:'<p>הסל ריק.</p><button class="x">סגירה</button>'}`)};
 box.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){cart.splice(+r.dataset.rm,1);$('cartN').textContent=cart.length;$('cartBtn').click()}if(e.target.id=='pay')form('פרטים להזמנה','שליחת הזמנה')});
 $('favBtn').onclick=()=>{const all=[...fav].map(k=>k.slice(1));open(`<h3>המועדפים שלי</h3>${all.length?all.map(n=>`<div class="cl">${n}</div>`).join(''):'<p>עוד לא סימנתם ספקים. לחצו ♥ ליד ספק כדי לשמור אותו.</p>'}<div class="acts2"><button class="x">סגירה</button></div>`)};
 $('loginBtn').onclick=()=>open(`<h3>כניסה</h3><form id="lf"><label for="lPhone">מספר טלפון</label><input id="lPhone" type="tel" required><p class="m">נשלח אליכם קוד אימות ב-SMS (בגרסה המלאה).</p><div class="acts2"><button class="btn">המשך</button><button type="button" class="x">ביטול</button></div></form>`);
@@ -351,11 +352,11 @@ $('nav').onclick=e=>{if(e.target.tagName=='A')$('nav').classList.remove('open')}
 const P={plan:['תכנון ותקציב','plan-banner.jpg'],tutors:['מורים פרטיים','tutor-banner.jpg'],syn:['בתי כנסת','syn-banner.jpg'],shop:['תשמישי קדושה','shop-banner.jpg'],dj:['דיג׳יי','dj-banner.jpg'],photo:['צלמים','photo-banner.jpg'],halls:['אולמות','hall-banner.jpg']};
 for(const k in P){const sec=$(k),w=sec.querySelector('.wrap');const h2=w.querySelector('h2');sec.insertAdjacentHTML('afterbegin',`<div class="pban" data-k="${k}" style="background-image:url(img/${P[k][1].includes('.')?P[k][1]:P[k][1]+'.jpg'})"><div class="wrap"><div class="crumb"><a href="#home">דף הבית</a> › ${P[k][0]}</div><h1>${h2.textContent}</h1></div></div>`);h2.remove();
  w.insertAdjacentHTML('beforeend',`<div class="more">${Object.keys(P).filter(x=>x!=k).map(x=>`<a href="#${x}">${P[x][0]} ←</a>`).join('')}</div>`)}
-function route(){const v=P[location.hash.slice(1)]?location.hash.slice(1):'home';
+function route(){const h=location.hash.slice(1),pr=/^p-\d+$/.test(h);const v=pr?'shop':P[h]?h:'home';
  document.querySelectorAll('[data-view]').forEach(e=>e.hidden=e.dataset.view!=v);
  document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')=='#'+v)||a.removeAttribute('aria-current'));
  document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')=='#'+v)a.setAttribute('aria-current','page')});
- document.title=(v=='home'?'':P[v][0]+' | ')+'הכל לבר מצווה';scrollTo(0,0)}
+ document.title=(v=='home'?'':P[v][0]+' | ')+'הכל לבר מצווה';scrollTo(0,0);if(pr){const e=document.getElementById(h);if(e){e.scrollIntoView({block:'center'});e.style.outline='3px solid var(--gold)'}}}
 addEventListener('hashchange',route);
 const STEPS=[
 ['date',12,'קביעת תאריך ופרשה','בדקו את הפרשה לפי תאריך הלידה העברי וקבעו תקציב ראשוני.',''],
