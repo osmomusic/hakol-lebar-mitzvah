@@ -55,7 +55,7 @@ nav a:first-child[aria-current=page]::after{width:calc(100% - 8px)}
 </style>
 <header><i class="orn a"></i><i class="orn b"></i><i class="orn c"></i><i class="orn d"></i><div class="wrap">
 <a class="logo" href="#home" aria-label="הכל לבר מצווה - דף הבית"><img class="lg-l" src="img/logo-main.png" alt="הכל לבר מצווה"><img class="lg-d" src="img/logo-main-dark.png" alt="הכל לבר מצווה"></a>
-<nav id="nav"><a href="#tutors">מורים פרטיים</a><a href="#syn">בתי כנסת</a><a href="#shop">תשמישי קדושה</a><a href="#dj">דיג׳יי</a><a href="#photo">צלמים</a><a href="#halls">אולמות</a><a href="#plan" class="navplan">תכנון ותקציב</a></nav>
+<nav id="nav"><a href="#tutors">מורים פרטיים</a><a href="#parasha">מצא את הפרשה</a><a href="#syn">בתי כנסת</a><a href="#shop">תשמישי קדושה</a><a href="#dj">דיג׳יי</a><a href="#photo">צלמים</a><a href="#halls">אולמות</a><a href="#plan" class="navplan">תכנון ותקציב</a></nav>
 <div class="acts"><button class="fav" id="favBtn" aria-label="מועדפים"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><b id="favN">0</b></button>
 <button class="login" id="loginBtn">כניסה</button><button class="burger" id="burger" aria-label="תפריט">☰</button></div>
 </div></header>
@@ -81,7 +81,7 @@ nav a:first-child[aria-current=page]::after{width:calc(100% - 8px)}
 <svg class="swash" viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M2 11 Q150 -2 298 7" stroke="#c8962b" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
 <p>מהשיעור הראשון ועד לרחבת הריקודים</p>
 <form class="search" id="heroForm">
-<select class="sel" id="hCat" aria-label="מה מחפשים?"><option value="tutors">מה מחפשים? מורה פרטי</option><option value="syn">בית כנסת</option><option value="shop">תשמישי קדושה</option><option value="dj">דיג׳יי</option><option value="photo">צלמים</option><option value="halls">אולמות</option><option value="plan">תכנון ומחשבון עלויות</option></select>
+<select class="sel" id="hCat" aria-label="מה מחפשים?"><option value="tutors">מה מחפשים? מורה פרטי</option><option value="parasha">מצא את הפרשה שלי</option><option value="syn">בית כנסת</option><option value="shop">תשמישי קדושה</option><option value="dj">דיג׳יי</option><option value="photo">צלמים</option><option value="halls">אולמות</option><option value="plan">תכנון ומחשבון עלויות</option></select>
 <select class="sel" id="hReg" aria-label="אזור"></select>
 <button class="btn" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>חיפוש</button>
 </form>
@@ -143,7 +143,7 @@ nav a:first-child[aria-current=page]::after{width:calc(100% - 8px)}
 .pban{height:clamp(220px,24vw,360px);background:center/cover;position:relative;margin-bottom:28px}.pban{border-bottom:3px solid var(--gold)}.pban::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,22,64,.15),rgba(11,22,64,.78))}
 .pban .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:30px;color:#fff}.pban h1{margin:0;font-size:clamp(36px,6vw,84px);line-height:1.05;font-weight:900;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .pban[data-k=syn]{background:#001834 url(img/syn-banner.jpg) left center/auto 100% no-repeat!important}.pban[data-k=syn]::after{background:linear-gradient(90deg,transparent 40%,rgba(0,24,52,.5))}@media(max-width:700px){.pban[data-k=syn]{background-size:cover!important;background-position:30% center!important}.pban[data-k=syn]::after{background:linear-gradient(rgba(0,24,52,0) 30%,rgba(0,24,52,.85))}}
-.pban[data-k=dj],.pban[data-k=tutors],.pban[data-k=syn],.pban[data-k=shop],.pban[data-k=photo],.pban[data-k=halls],.pban[data-k=plan]{height:clamp(240px,30vw,460px);background-position:22% 55%}.pban[data-k=tutors]{background-position:25% 62%}.pban[data-k=shop]{background-position:20% 62%}.pban[data-k=photo]{background-position:20% 40%}.pban[data-k=halls]{background-position:20% 55%}.pban[data-k=plan]{background-position:15% 50%}.pban[data-k=plan] h1{max-width:8.5em;text-wrap:balance}.pban[data-k=dj]::after,.pban[data-k=tutors]::after,.pban[data-k=shop]::after,.pban[data-k=photo]::after,.pban[data-k=halls]::after,.pban[data-k=plan]::after{background:linear-gradient(90deg,rgba(11,22,64,0) 35%,rgba(11,22,64,.55) 70%,rgba(11,22,64,.7))}@media(max-width:700px){.pban[data-k=dj]{background-position:28% 60%}.pban[data-k=tutors]{background-position:30% 55%}.pban[data-k=shop]{background-position:22% 60%}.pban[data-k=photo]{background-position:25% 40%}.pban[data-k=halls]{background-position:28% 55%}.pban[data-k=plan]{background-position:18% 50%}.pban[data-k=dj]::after,.pban[data-k=tutors]::after,.pban[data-k=shop]::after,.pban[data-k=photo]::after,.pban[data-k=halls]::after,.pban[data-k=plan]::after{background:linear-gradient(rgba(11,22,64,0) 30%,rgba(11,22,64,.8))}}
+.pban[data-k=dj],.pban[data-k=tutors],.pban[data-k=syn],.pban[data-k=shop],.pban[data-k=photo],.pban[data-k=halls],.pban[data-k=plan]{height:clamp(240px,30vw,460px);background-position:22% 55%}.pban[data-k=tutors]{background-position:25% 62%}.pban[data-k=shop]{background-position:20% 62%}.pban[data-k=photo]{background-position:20% 40%}.pban[data-k=parasha]{background-position:30% 12%}.pban[data-k=halls]{background-position:20% 55%}.pban[data-k=plan]{background-position:15% 50%}.pban[data-k=plan] h1{max-width:8.5em;text-wrap:balance}.pban[data-k=dj]::after,.pban[data-k=tutors]::after,.pban[data-k=shop]::after,.pban[data-k=photo]::after,.pban[data-k=halls]::after,.pban[data-k=plan]::after{background:linear-gradient(90deg,rgba(11,22,64,0) 35%,rgba(11,22,64,.55) 70%,rgba(11,22,64,.7))}@media(max-width:700px){.pban[data-k=dj]{background-position:28% 60%}.pban[data-k=tutors]{background-position:30% 55%}.pban[data-k=shop]{background-position:22% 60%}.pban[data-k=photo]{background-position:25% 40%}.pban[data-k=halls]{background-position:28% 55%}.pban[data-k=plan]{background-position:18% 50%}.pban[data-k=dj]::after,.pban[data-k=tutors]::after,.pban[data-k=shop]::after,.pban[data-k=photo]::after,.pban[data-k=halls]::after,.pban[data-k=plan]::after{background:linear-gradient(rgba(11,22,64,0) 30%,rgba(11,22,64,.8))}}
 .crumb{font-size:clamp(15px,1.5vw,21px);font-weight:700;margin-bottom:10px}.crumb a{color:#e3b960}
 [data-view][hidden]{display:none!important}
 .more{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}.more a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;text-decoration:none;font-weight:600}.more a:hover{border-color:var(--blue2)}
@@ -168,6 +168,36 @@ nav a:first-child[aria-current=page]::after{width:calc(100% - 8px)}
 <section class="list" id="tutors" data-view="tutors" hidden><div class="wrap">
 <div class="lh"><div><h2>מורים פרטיים</h2><p>הכנה לבר מצווה: קריאה בתורה, הפטרה, טעמים, דרשה והנחת תפילין.</p></div><div class="filt"><select class="sel" data-f="tutors" aria-label="אזור"></select></div></div>
 <div class="grid" id="g-tutors"></div><p class="note">לתיאום שיעור מחייגים ישירות למורה.</p></div></section>
+
+<section class="list" id="parasha" data-view="parasha" hidden><div class="wrap">
+<style>
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}
+.pf{background:var(--card);border:1.5px solid var(--gold);border-radius:18px;padding:22px;display:grid;gap:14px}
+.pf label{font-weight:700;display:grid;gap:6px}.pf input[type=date]{min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;background:var(--bg);color:var(--ink);width:100%}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg .chip{flex:1 1 120px}
+.pres{background:#0f1d5a;color:#f3e7c8;border-radius:18px;padding:26px;min-height:100%;border:3px double #c9973a}
+.pres h3{margin:0 0 4px;color:#e3b960;font-size:18px;font-weight:700}
+.pres .big{font-size:clamp(40px,6vw,68px);line-height:1.05;font-weight:900;color:#fff;margin:4px 0 14px}
+.prow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.prow div{background:rgba(255,255,255,.07);border-radius:12px;padding:12px}.prow small{display:block;color:#cdbf9c;font-size:14px}.prow b{font-size:20px}
+.pres .acts3{display:flex;flex-wrap:wrap;gap:10px}.pres .acts3 a,.pres .acts3 button{background:#e3b960;color:#0b1640;border:0;border-radius:12px;min-height:44px;padding:0 16px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer;font:inherit;font-weight:800}
+.pres .acts3 .ol{background:none;color:#e3b960;border:1.5px solid #e3b960}
+.pnote{font-size:14px;color:#cdbf9c;margin:14px 0 0}
+@media(max-width:860px){.pc{grid-template-columns:1fr}}
+</style>
+<div class="lh"><div><h2>מצא את הפרשה שלי</h2><p>הזינו את תאריך הלידה הלועזי, ונחשב את התאריך העברי, את תאריך בר המצווה ואת פרשת השבוע של העלייה לתורה.</p></div></div>
+<div class="pc">
+<form class="pf" id="pForm">
+<label for="pBirth">תאריך לידה (לועזי)<input id="pBirth" type="date" required min="1990-01-01" max="2030-12-31"></label>
+<div><b>מתי נולד?</b><div class="seg" data-k="sun" style="margin-top:6px"><button type="button" class="chip" data-v="0" aria-pressed="true">לפני השקיעה</button><button type="button" class="chip" data-v="1" aria-pressed="false">אחרי השקיעה</button></div></div>
+<div><b>חגיגה</b><div class="seg" data-k="kind" style="margin-top:6px"><button type="button" class="chip" data-v="13" aria-pressed="true">בר מצווה (13)</button><button type="button" class="chip" data-v="12" aria-pressed="false">בת מצווה (12)</button></div></div>
+<div><b>מקום הקריאה</b><div class="seg" data-k="il" style="margin-top:6px"><button type="button" class="chip" data-v="1" aria-pressed="true">בארץ ישראל</button><button type="button" class="chip" data-v="0" aria-pressed="false">בחוץ לארץ</button></div></div>
+<button class="btn" type="submit">חשב לי את הפרשה ←</button>
+<p class="m" style="margin:0;font-size:14px">אחרי השקיעה התאריך העברי כבר עובר ליום הבא. סדר הפרשות בחוץ לארץ שונה לפעמים מזה שבארץ.</p>
+</form>
+<div class="pres" id="pRes" aria-live="polite"><h3>הפרשה שלך</h3><div class="big">?</div><p>בחרו תאריך לידה ולחצו "חשב לי את הפרשה".</p></div>
+</div>
+</div></section>
 
 <section class="list" id="syn" data-view="syn" hidden><div class="wrap">
 <div class="lh"><div><h2>בתי כנסת</h2><p>בתי כנסת לעלייה לתורה ורבנים לשאלות ולליווי, לפי אזור, עיר ושכונה. לתיאום מחייגים ישירות.</p></div><div class="filt"><select class="sel" id="synT" aria-label="סוג"><option value="">בתי כנסת ורבנים</option><option value="בית כנסת">בתי כנסת</option><option value="רב">רבנים</option></select><select class="sel" id="synN" hidden></select><select class="sel" id="synLoc" aria-label="אזור ועיר"></select><select class="sel" data-f="syn" aria-label="אזור" hidden></select></div></div>
@@ -254,7 +284,7 @@ footer .s{color:var(--gold);font-weight:700}
 
 <footer><div class="wrap">
 <div class="fg"><div><h3>הכל לבר מצווה</h3><p class="s">מהשיעור הראשון ועד לרחבת הריקודים</p><p>כל הספקים לבר המצווה במקום אחד: מורים, בתי כנסת, תשמישי קדושה, דיג׳יי, צלמים ואולמות בכל הארץ.</p></div>
-<div><h3>קטגוריות</h3><a href="#tutors">מורים פרטיים</a><a href="#syn">בתי כנסת</a><a href="#shop">תשמישי קדושה</a><a href="#dj">דיג׳יי</a><a href="#photo">צלמים</a><a href="#halls">אולמות</a><a href="#plan">תכנון האירוע ומחשבון עלויות</a></div>
+<div><h3>קטגוריות</h3><a href="#tutors">מורים פרטיים</a><a href="#parasha">מצא את הפרשה</a><a href="#syn">בתי כנסת</a><a href="#shop">תשמישי קדושה</a><a href="#dj">דיג׳יי</a><a href="#photo">צלמים</a><a href="#halls">אולמות</a><a href="#plan">תכנון האירוע ומחשבון עלויות</a></div>
 <div><h3>לספקים</h3><a href="#" id="joinLink">הצטרפות כספק</a><a href="#" id="contactLink">צור קשר</a></div></div>
 <div class="copy">© 2026 הכל לבר מצווה · פותח על ידי Osmo Softwares</div>
 </div></footer>
@@ -349,7 +379,7 @@ $('joinLink').onclick=e=>{e.preventDefault();form('הצטרפות כספק','ש�
 $('contactLink').onclick=e=>{e.preventDefault();form('צור קשר','שליחה')};
 $('burger').onclick=()=>$('nav').classList.toggle('open');
 $('nav').onclick=e=>{if(e.target.tagName=='A')$('nav').classList.remove('open')};
-const P={plan:['תכנון ותקציב','plan-banner.jpg'],tutors:['מורים פרטיים','tutor-banner.jpg'],syn:['בתי כנסת','syn-banner.jpg'],shop:['תשמישי קדושה','shop-banner.jpg'],dj:['דיג׳יי','dj-banner.jpg'],photo:['צלמים','photo-banner.jpg'],halls:['אולמות','hall-banner.jpg']};
+const P={plan:['תכנון ותקציב','plan-banner.jpg'],tutors:['מורים פרטיים','tutor-banner.jpg'],parasha:['מצא את הפרשה','hero.jpg'],syn:['בתי כנסת','syn-banner.jpg'],shop:['תשמישי קדושה','shop-banner.jpg'],dj:['דיג׳יי','dj-banner.jpg'],photo:['צלמים','photo-banner.jpg'],halls:['אולמות','hall-banner.jpg']};
 for(const k in P){const sec=$(k),w=sec.querySelector('.wrap');const h2=w.querySelector('h2');sec.insertAdjacentHTML('afterbegin',`<div class="pban" data-k="${k}" style="background-image:url(img/${P[k][1].includes('.')?P[k][1]:P[k][1]+'.jpg'})"><div class="wrap"><div class="crumb"><a href="#home">דף הבית</a> › ${P[k][0]}</div><h1>${h2.textContent}</h1></div></div>`);h2.remove();
  w.insertAdjacentHTML('beforeend',`<div class="more">${Object.keys(P).filter(x=>x!=k).map(x=>`<a href="#${x}">${P[x][0]} ←</a>`).join('')}</div>`)}
 function route(){const h=location.hash.slice(1),pr=/^p-\d+$/.test(h);const v=pr?'shop':P[h]?h:'home';
@@ -428,6 +458,33 @@ const shopMap={'תפילין':'tefillin','טליתות':'tallit','כיפות':'k
 document.body.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(!a)return;const x=D.shop.find(r=>r[0]==a.dataset.add);const k=shopMap[x[1]];pl.pick[k]=x[0];pl.on[k]=true;pl.p[k]=num(x[2]);if(k=='tefillin')pl.pick.tefillin=x[0];keep();drawPlan()});
 H?.ready?H.ready(d=>{if(d&&d.on){pl=Object.assign(defP(),d);drawPlan()}}):0;
 drawPlan();
+{const pst={sun:'0',kind:'13',il:'1'};let HC=null,res=null;
+document.querySelectorAll('#pForm .seg').forEach(g=>g.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));pst[g.dataset.k]=b.dataset.v;if(res)go()});
+const load=()=>HC?Promise.resolve(HC):new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/@hebcal/core@6.15.0/dist/bundle.min.js';sc.onload=()=>ok(HC=window.hebcal);sc.onerror=no;document.head.appendChild(sc)});
+const DAYS=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+const gdt=d=>`יום ${DAYS[d.getDay()]}, ${d.toLocaleDateString('he-IL',{day:'numeric',month:'long',year:'numeric'})}`;
+const out=h=>{$('pRes').innerHTML=h};
+async function go(){const v=$('pBirth').value;if(!v)return;out('<h3>מחשב...</h3><div class="big">⏳</div>');
+ let L;try{L=await load()}catch(e){out('<h3>שגיאה</h3><p>לא הצלחנו לטעון את לוח השנה העברי. בדקו את החיבור ונסו שוב.</p>');return}
+ const {HDate,getSedra,Locale}=L,he=t=>Locale.gettext(t,'he-x-NoNikud');
+ const [y,m,d]=v.split('-').map(Number);const g=new Date(y,m-1,d+(pst.sun=='1'?1:0),12);
+ const hb=new HDate(g),by=hb.getFullYear()+(+pst.kind),leap=HDate.isLeapYear(by),wasLeap=HDate.isLeapYear(hb.getFullYear());
+ let mo=hb.getMonth();if(!wasLeap&&mo===12&&leap)mo=13;if(wasLeap&&mo===13&&!leap)mo=12;
+ const max=HDate.daysInMonth(mo,by),bm=hb.getDate()>max?new HDate(max,mo,by).next():new HDate(hb.getDate(),mo,by);
+ const il=pst.il=='1',shab=bm.getDay()===6?bm:bm.onOrAfter(6);
+ const name=s=>{const r=getSedra(s.getFullYear(),il).lookup(s);return {chag:r.chag,t:r.parsha.map(he).join('-')}};
+ let p=name(shab),next=null;if(p.chag){let s=shab.add(7,'d');for(let i=0;i<4;i++){const q=name(s);if(!q.chag){next={s,q};break}s=s.add(7,'d')}}
+ const word=pst.kind=='13'?'בר':'בת';
+ res={date:bm.greg()};
+ out(`<h3>הפרשה של ${word} המצווה</h3><div class="big">${p.chag?p.t:'פרשת '+p.t}</div>
+ <div class="prow"><div><small>תאריך לידה עברי</small><b>${hb.renderGematriya(true)}</b></div><div><small>תאריך ${word} המצווה</small><b>${bm.renderGematriya(true)}</b></div>
+ <div><small>${word} המצווה חל ב</small><b>${gdt(bm.greg())}</b></div><div><small>שבת העלייה לתורה</small><b>${gdt(shab.greg())}</b><br><small>${shab.renderGematriya(true)}</small></div></div>
+ ${next?`<p>השבת הזו חלה בחג, ולכן קוראים בה קריאה מיוחדת. הפרשה הרגילה הבאה היא <b>פרשת ${next.q.t}</b>, ב${gdt(next.s.greg())}.</p>`:''}
+ <div class="acts3"><a href="#tutors">מורה פרטי להכנה ←</a><a href="#syn">בית כנסת לעלייה לתורה ←</a><button type="button" id="pToPlan" class="ol">להכניס את התאריך לתכנון</button></div>
+ <p class="pnote">מנהגי הקריאה משתנים בין קהילות. כדאי לאשר את הפרשה ואת ההפטרה עם הרב או המורה.</p>`)}
+$('pForm').onsubmit=e=>{e.preventDefault();go()};
+$('pRes').addEventListener('click',e=>{if(e.target.id=='pToPlan'&&res){const d=res.date;pl.date=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;keep();drawPlan();location.hash='plan';toast('התאריך נכנס לתכנון')}});
+}
 save();render();route();
 }
 </script>
