@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl" data-page="shop" data-pid="3">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5GzelFr4t1pF/YF9yoewJ4jRb81+eJh6ooiJc/Wcf4Q=' 'sha256-DbJRq5oMOtYpCrgg09UUjyl2raK1Sf9SInh7FEKwFCc=' 'sha256-HUOCka+CbniPo4PYFlYtmwHT7DcsFaDlxMzoZMFiVyc=' 'sha256-Of6bKLvA1oMSW7NbddQ/Dy7Sr6KRNXN7zPkkAKvcvhw=' 'sha256-TDrlIGTtJPCkfU0mqg1lQ4bvUYPArm6OG2AeUHzv9fo=' 'sha256-WVvZoB0HnrPGCzZNvjjCJT9gAxOc5gx/cLaLl5yzWEQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5GzelFr4t1pF/YF9yoewJ4jRb81+eJh6ooiJc/Wcf4Q=' 'sha256-DbJRq5oMOtYpCrgg09UUjyl2raK1Sf9SInh7FEKwFCc=' 'sha256-HUOCka+CbniPo4PYFlYtmwHT7DcsFaDlxMzoZMFiVyc=' 'sha256-Of6bKLvA1oMSW7NbddQ/Dy7Sr6KRNXN7zPkkAKvcvhw=' 'sha256-TDrlIGTtJPCkfU0mqg1lQ4bvUYPArm6OG2AeUHzv9fo=' 'sha256-dEsr2wwIl5AGVnpQL+gKnk36FD1e9eQRMLCEfOgI4rI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -214,12 +214,12 @@ html.a-stop *,html.a-stop *::before,html.a-stop *::after{animation:none!importan
 .iv-app{display:grid;grid-template-columns:250px minmax(0,1fr) 340px;gap:22px;align-items:start}
 .iv-app h3{margin:0 0 12px;font-size:19px;font-weight:900}
 .iv-gal,.iv-form,.iv-prev{background:var(--card);border:1px solid rgba(212,165,55,.4);border-radius:22px;padding:16px;box-shadow:0 16px 40px -24px rgba(11,22,64,.35)}
-.iv-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.iv-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;max-height:1060px;overflow:auto;padding:2px}
 .iv-thumbs button{padding:6px 6px 8px;border-radius:14px;border:2px solid transparent;background:rgba(212,165,55,.08);cursor:pointer;font:inherit;font-size:13px;font-weight:700;color:inherit;display:grid;gap:6px;transition:transform .2s,border-color .2s}
 .iv-thumbs button:hover{transform:translateY(-3px)}.iv-thumbs button[aria-checked=true]{border-color:#d4a537;background:rgba(212,165,55,.18)}
-.iv-thumbs canvas{width:100%;aspect-ratio:2/3;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.iv-thumbs canvas{width:100%;height:auto;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 .iv-prev{position:sticky;top:180px;text-align:center}
-#ivCv{width:100%;max-width:440px;aspect-ratio:2/3;border-radius:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.5);background:#fff}
+#ivCv{width:100%;max-width:440px;height:auto;border-radius:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.5);background:#fff}
 .iv-send{margin-top:16px;display:grid;gap:10px;max-width:440px;margin-inline:auto}
 .iv-wa{width:100%;justify-content:center;font-size:19px;padding:16px;display:flex;gap:10px;align-items:center}
 .iv-sec{display:grid;grid-template-columns:1fr 1fr;gap:10px}.iv-sec .btn{justify-content:center;font-size:15px;padding:12px 8px}
@@ -516,6 +516,7 @@ footer .s{color:var(--gold);font-weight:700}
   <p class="iv-hint">בנייד: התמונה וטקסט ההזמנה נשלחים ישר לוואטסאפ. במחשב: התמונה יורדת למחשב, וחלון וואטסאפ נפתח עם טקסט ההזמנה. מצרפים את התמונה ושולחים.</p></div></div>
  <form class="iv-form" id="ivForm" autocomplete="off"><h3>פרטי ההזמנה</h3>
   <label for="ivIntro">שורת פתיחה</label><input id="ivIntro" maxlength="90">
+  <label for="ivTitle">כותרת (בעיצובים המאוירים)</label><input id="ivTitle" maxlength="30">
   <label for="ivName">שם חתן בר המצווה</label><input id="ivName" maxlength="30">
   <label for="ivSub">שורה מתחת לשם (לא חובה)</label><input id="ivSub" maxlength="60" placeholder="לדוגמה: בן לאורית ויוסי">
   <div class="iv-2"><div><label for="ivDate">תאריך האירוע</label><input id="ivDate" type="date"></div><div><label for="ivTime">שעה</label><input id="ivTime" type="time"></div></div>
@@ -929,16 +930,35 @@ if(L){const burst=()=>{if(RM)return;const b=L.querySelector('.lboy').getBounding
 </script>
 <script>
 {const $=i=>document.getElementById(i),cv=$('ivCv');
-if(cv){let ctx=cv.getContext('2d');const W=1080,H=1620,K='bm-inv';
+if(cv){let ctx=cv.getContext('2d');const W=1080,K='bm-inv';let H=1620;
 const ACC=[['#b8862b','זהב'],['#1f3fa8','כחול'],['#8a8f98','כסף'],['#7a1f3d','בורדו'],['#1f6b4a','ירוק']];
-const TPL=[
+const NAVY='#14275e',WH='#ffffff';
+const IT=(id,n,img,iw,ih,lay)=>({id,n,img,iw,ih,lay,bg:['#fbf3e2','#f3e6c8'],ink:NAVY,acc:'#b8862b'});
+const nameBlock=(t,v,cx,y1,y2,mw)=>{if(v.name){t('בר המצווה של',cx,y1,38,mw,600);t(v.name,cx,y2,110*v.ns,mw,900)}else t(v.title,cx,y2,110,mw,900)};
+const ITPL=[
+ IT('arch','קשת מרוקאית','inv-arch.jpg',968,1404,(t,v)=>{nameBlock(t,v,484,445,540,560);t(v.fam1,484,662,36,600,700);t(v.dn,484,900,34,300,800);t([v.heb,v.tl].filter(Boolean).join(' · '),484,988,30,310,700);t(v.va,484,1074,32,320,800);t(v.close,484,1244,44,460,800)}),
+ IT('jlmgold','ירושלים של זהב','inv-jlmgold.jpg',1055,1491,(t,v)=>{nameBlock(t,v,531,482,578,470);t(v.fam1,531,700,38,600,700);t(v.day,745,903,34,175,800);t(v.num,745,945,26,175,600);t(v.time,537,903,36,170,800);t(v.heb,537,945,24,170,600);t(v.venue,312,903,32,190,800);t(v.addr,312,945,24,200,600);t(v.close,531,1054,44,520,800)}),
+ IT('scroll','ספר תורה','inv-scroll.jpg',1086,1448,(t,v)=>{t(v.title,548,396,104,580,900);t(v.fam1,548,545,36,640,700);t(v.fam2n,548,603,34,680,600);t(v.day,820,826,30,230,800);t(v.num,820,866,28,230,600);t(v.time,578,830,34,190,800);t(v.heb,578,866,22,190,600);t(v.venue,318,826,30,250,800);t(v.addr,318,866,22,260,600);t(v.close,580,1062,36,340,800,WH)}),
+ IT('aron','ארון הקודש','inv-aron.jpg',1086,1448,(t,v)=>{t(v.title,543,438,92,520,900);t(v.fam1,543,552,34,640,700);t(v.fam2,543,608,34,700,600);t(v.name,543,676,46*v.ns,420,900);t(v.time,340,852,34,220,800);t(v.heb,340,895,22,230,600);t(v.day,740,852,32,230,800);t(v.num,740,895,28,230,600);t(v.venue,543,1017,32,480,800);t(v.addr,543,1060,26,500,600);t(v.extra||v.close,543,1203,30,520,700)}),
+ IT('tallit2','טלית וספר תורה','inv-tallit.jpg',1086,1448,(t,v)=>{t(v.title,543,645,96,560,900);t(v.fam1,543,754,34,620,700);t(v.fam2n,543,806,32,640,600);t(v.time,292,950,34,190,800);t(v.num,544,950,30,200,800);t(v.heb,544,984,22,200,600);t(v.day,796,950,32,200,800);t(v.venue,543,1085,32,440,800);t(v.addr,543,1118,20,440,600);t(v.close,543,1232,38,320,800,WH)}),
+ IT('lantern','פנסים','inv-lantern.jpg',1086,1448,(t,v)=>{t(v.title,543,412,96,540,900);t(v.fam1,543,541,34,600,700);t(v.fam2,543,596,32,620,600);t(v.name||'',543,712,44*v.ns,360,900,WH);t(v.time,280,885,34,180,800);t(v.num,543,885,30,200,800);t(v.heb,543,925,22,200,600);t(v.day,808,885,30,200,800);t(v.venue,543,1062,32,440,800);t(v.addr,543,1094,22,440,600);t(v.close,543,1188,40,360,800)}),
+ IT('hamsa','חמסה','inv-hamsa.jpg',1086,1448,(t,v)=>{t(v.title,543,432,104,600,900);t(v.fam1,543,572,34,620,700);t(v.fam2n,543,632,34,660,600);t(v.venue,855,838,30,220,800);t(v.addr,855,880,22,230,600);t(v.day,572,838,30,240,800);t(v.num,572,880,28,240,600);t(v.time,238,846,34,200,800);t(v.heb,238,885,22,200,600);t(v.close,543,1080,40,400,800,WH)}),
+ IT('football','כדורגל כחול-לבן','inv-sp-football.jpg',1024,1536,(t,v)=>{const N='#0d1f5c';t(v.name,675,838,120*v.ns,400,900,N);t(v.day,810,1037,30,240,800,N);t(v.num,810,1085,44,250,900,N);t(v.heb,810,1122,24,240,600,N);t(v.time,512,1062,52,180,900,N);t('קבלת פנים',512,1100,26,180,700,N);t(v.venue,222,1040,30,250,800,N);t(v.addr,222,1085,28,250,700,N)}),
+ IT('basket','כדורסל','inv-sp-basket.jpg',1024,1536,(t,v)=>{const N='#111';t(v.name,650,712,130*v.ns,420,900,N);t(v.day,805,958,32,250,800,N);t(v.num,805,1015,46,260,900,N);t(v.heb,805,1058,26,250,600,N);t(v.time,512,975,44,170,900,N);t('קבלת פנים',512,1030,24,170,600,'#333');t(v.venue,230,960,32,250,800,N);t(v.addr,230,1010,28,250,600,N)}),
+ IT('champions','ליגת האלופות','inv-sp-champions.jpg',1024,1536,(t,v)=>{const N='#0d1f5c';t(v.name,620,628,170*v.ns,470,900,'#ffffff',N);t('קבלת פנים',838,1000,30,200,700,N);t(v.time,838,1048,40,200,900,N);t(v.day,537,1000,30,230,800,N);t(v.num,537,1055,40,240,900,N);t(v.heb,537,1100,24,240,600,N);t(v.venue,232,1005,30,170,800,N);t(v.addr,232,1055,28,170,700,N)}),
+ IT('beach','כדורעף בחוף','inv-sp-beach.jpg',1024,1536,(t,v)=>{const N='#13265c';t(v.name,630,555,130*v.ns,400,900,'#0e8fa0');t(v.day,812,942,32,240,800,N);t(v.num,812,992,40,240,900,N);t(v.heb,812,1028,24,240,600,N);t('בשעה',523,946,30,140,700,N);t(v.time,523,1000,40,140,900,N);t(v.venue,258,948,30,230,800,N);t(v.addr,258,1000,30,230,800,N)}),
+ IT('race','מכוניות מרוץ','inv-sp-race.jpg',1024,1536,(t,v)=>{const N='#111';t(v.name,520,745,104*v.ns,350,900,'#ffffff');t(v.day,812,890,32,230,900,N);t(v.num,812,935,36,230,900,N);t(v.heb,812,968,22,230,600,N);t(v.time,512,895,38,165,900,N);t('קבלת פנים',512,935,24,165,700,N);t(v.venue,230,895,30,260,800,N);t(v.addr,230,935,26,260,600,N)}),
+ IT('purple','כדורגל סגול','inv-sp-purple.jpg',1024,1536,(t,v)=>{const N='#111';t(v.name,735,595,104*v.ns,320,900,'#ffffff');t(v.day,820,682,30,270,800,N);t(v.num,820,722,34,270,900,N);t(v.heb,820,760,22,270,600,N);t('בשעה',820,828,30,160,800,N);t(v.time,820,878,44,160,900,'#4b1f9c');t(v.venue,820,945,30,250,800,N);t(v.addr,820,990,28,250,700,N)})];
+
+const IMGS={};const loadImg=src=>{if(!IMGS[src]){const im=new Image();im.onload=()=>{try{redraw()}catch(e){}};im.src='img/'+src;IMGS[src]=im}return IMGS[src]};
+const TPL=[...ITPL,
  {id:'parch',n:'קלף זהב',bg:['#fffaf0','#f1dfb4'],ink:'#0b1640',acc:'#b8862b',frame:1,sky:1},
  {id:'navy',n:'כחול מלכותי',bg:['#16307a','#070f33'],ink:'#f7e9c4',acc:'#e3b960',frame:1,stars:1,dark:1},
  {id:'jlm',n:'ירושלים',bg:['#ffffff','#e9effa'],ink:'#13265c',acc:'#1f3fa8',frame:1,sky:1,stripes:1},
  {id:'tallit',n:'טלית',bg:['#fffefa','#f3efe3'],ink:'#13265c',acc:'#1f3fa8',tallit:1},
  {id:'night',n:'לילה זהוב',bg:['#2b2110','#0d0b08'],ink:'#fbe7b0',acc:'#d4a537',frame:1,sparkle:1,dark:1},
  {id:'modern',n:'מודרני',bg:['#ffffff','#f7f7f5'],ink:'#111827',acc:'#c8962b',line:1}];
-const DEF={tpl:'parch',acc:'',font:'Noto Sans Hebrew',size:100,f:{ivIntro:'הנכם מוזמנים לחגוג עימנו את בר המצווה של',ivName:'דניאל',ivSub:'',ivDate:'',ivTime:'19:30',ivHeb:'',ivVenue:'אולם האירועים',ivAddr:'',ivExtra:'',ivClose:'נשמח לראותכם!',ivFam:'',ivRsvp:''}};
+const DEF={tpl:'arch',acc:'',font:'Noto Sans Hebrew',size:100,f:{ivIntro:'הנכם מוזמנים לחגוג עימנו את בר המצווה של',ivTitle:'בר מצווה',ivName:'דניאל',ivSub:'',ivDate:'',ivTime:'19:30',ivHeb:'',ivVenue:'אולם האירועים',ivAddr:'',ivExtra:'',ivClose:'נשמח לראותכם!',ivFam:'משפחת כהן',ivRsvp:''}};{const d=new Date(Date.now()+90*864e5);DEF.f.ivDate=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
 const FIELDS=Object.keys(DEF.f);let S=JSON.parse(JSON.stringify(DEF)),photo=null,hebAuto=true;
 try{const o=JSON.parse(localStorage.getItem(K)||'null');if(o&&typeof o=='object'){if(TPL.some(t=>t.id==o.tpl))S.tpl=o.tpl;if(ACC.some(a=>a[0]==o.acc))S.acc=o.acc;if(['Noto Sans Hebrew','Frank Ruhl Libre','Suez One'].includes(o.font))S.font=o.font;S.size=Math.min(130,Math.max(70,+o.size||100));if(o.f&&typeof o.f=='object')for(const k of FIELDS)if(typeof o.f[k]=='string')S.f[k]=o.f[k].slice(0,90);hebAuto=!S.f.ivHeb}}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
@@ -954,7 +974,11 @@ let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
 function wrap(t,maxW){const w=t.split(/\s+/);const L=[];let c='';for(const x of w){const n=c?c+' '+x:x;if(ctx.measureText(n).width>maxW&&c){L.push(c);c=x}else c=n}if(c)L.push(c);return L}
 
 
-function renderTo(X,T,thumb){const c=X;const A=S.acc||T.acc,F=S.f,font=S.font;
+function renderTo(X,T,thumb){const c=X;const A=S.acc||T.acc,F=S.f,font=S.font;H=T.img?Math.round(W*T.ih/T.iw):1620;
+ if(T.img){const im=loadImg(T.img);c.fillStyle='#fbf3e2';c.fillRect(0,0,W,H);if(!(im.complete&&im.naturalWidth))return;const k=W/T.iw;c.drawImage(im,0,0,W,H);c.direction='rtl';c.textAlign='center';c.textBaseline='alphabetic';
+  const t=(s,x,y,sz,mw,wt,col,stk)=>{if(!s)return;let z=sz*k;const f=z2=>`${wt} ${z2}px "${font}", "Noto Sans Hebrew", sans-serif`;c.font=f(z);const w=c.measureText(s).width,m=mw*k;if(w>m){z*=m/w;c.font=f(z)}if(stk){c.lineJoin='round';c.lineWidth=z*.12;c.strokeStyle=stk;c.strokeText(s,x*k,y*k)}c.fillStyle=col||NAVY;c.fillText(s,x*k,y*k)};
+  const ok=/^\d{4}-\d{2}-\d{2}$/.test(F.ivDate);let day='',num='';if(ok){const [yy,mm,dd]=F.ivDate.split('-').map(Number);day='יום '+DAYS[new Date(yy,mm-1,dd).getDay()];num=`${dd}.${mm}.${yy}`}
+  T.lay(t,{title:F.ivTitle||'בר מצווה',name:F.ivName,ns:S.size/100,fam1:F.ivFam?`${F.ivFam} שמחה להזמינכם`:'הנכם מוזמנים',fam2:'לשמחת בר המצווה של בננו היקר',fam2n:F.ivName?`לשמחת בר המצווה של בננו ${F.ivName}`:'לשמחת בר המצווה של בננו היקר',day,num,dn:[day,num].filter(Boolean).join(', '),heb:F.ivHeb,time:F.ivTime,tl:F.ivTime?`בשעה ${F.ivTime}`:'',venue:F.ivVenue,addr:F.ivAddr,va:[F.ivVenue,F.ivAddr].filter(Boolean).join(', '),close:F.ivClose,extra:F.ivExtra});return}
  const gr=c.createLinearGradient(0,0,0,H);gr.addColorStop(0,T.bg[0]);gr.addColorStop(1,T.bg[1]);c.fillStyle=gr;c.fillRect(0,0,W,H);
  const _ctx=ctx;ctx=c;
  if(T.stars||T.sparkle){seed=T.stars?3:11;for(let i=0;i<(T.sparkle?120:70);i++){c.globalAlpha=.25+rnd()*.6;c.fillStyle=T.sparkle?A:'#fff';const r=rnd()*(T.sparkle?4:2.4)+.6;c.beginPath();c.arc(rnd()*W,rnd()*H*.85,r,0,7);c.fill()}c.globalAlpha=1}
@@ -979,8 +1003,8 @@ function renderTo(X,T,thumb){const c=X;const A=S.acc||T.acc,F=S.f,font=S.font;
  if(ph){const r=130,cx=W/2,cy=y+r+10;c.save();c.beginPath();c.arc(cx,cy,r,0,7);c.clip();const s2=Math.max(2*r/photo.width,2*r/photo.height);c.drawImage(photo,cx-photo.width*s2/2,cy-photo.height*s2/2,photo.width*s2,photo.height*s2);c.restore();c.strokeStyle=A;c.lineWidth=8;c.beginPath();c.arc(cx,cy,r+4,0,7);c.stroke();y+=2*r+60}
  for(const it of items){if(it.orn){y+=it.gap*k+ex/2;orn(W/2,y,320,A);y+=it.gap*k+ex/2;continue}c.font=`${it.wt} ${it.sz*k}px "${font}", "Noto Sans Hebrew", sans-serif`;c.fillStyle=it.col;for(const l of it.lines){y+=it.sz*k;c.fillText(l,W/2,y);y+=it.sz*k*.22}y+=it.gap*k+ex}
  ctx=_ctx}
-let tmr;const redraw=()=>{renderTo(ctx,TPL.find(t=>t.id==S.tpl)||TPL[0]);clearTimeout(tmr);tmr=setTimeout(thumbs,150)};
-const gal=$('ivGal');gal.innerHTML=TPL.map(t=>`<button type="button" role="radio" data-t="${t.id}" aria-checked="false"><canvas width="216" height="324" aria-hidden="true"></canvas>${t.n}</button>`).join('');
+let tmr;const redraw=()=>{const T0=TPL.find(t=>t.id==S.tpl)||TPL[0],h0=T0.img?Math.round(W*T0.ih/T0.iw):1620;if(cv.height!==h0)cv.height=h0;renderTo(ctx,T0);clearTimeout(tmr);tmr=setTimeout(thumbs,150)};
+const gal=$('ivGal');gal.innerHTML=TPL.map(t=>`<button type="button" role="radio" data-t="${t.id}" aria-checked="false"><canvas width="216" height="${t.img?Math.round(216*t.ih/t.iw):324}" aria-hidden="true"></canvas>${t.n}</button>`).join('');
 function thumbs(){gal.querySelectorAll('button').forEach(b=>{const T=TPL.find(t=>t.id==b.dataset.t);const C=b.querySelector('canvas'),X=C.getContext('2d');X.setTransform(C.width/W,0,0,C.width/W,0,0);renderTo(X,T,1);b.setAttribute('aria-checked',S.tpl==T.id)})}
 gal.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;S.tpl=b.dataset.t;S.acc='';syncSw();save();redraw()});
 const sw=$('ivAcc');sw.innerHTML=ACC.map(([c,n])=>`<button type="button" role="radio" data-c="${c}" aria-label="${n}" title="${n}" style="background:${c}" aria-checked="false"></button>`).join('');
