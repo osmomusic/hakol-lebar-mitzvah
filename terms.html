@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl" data-page="terms">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5GzelFr4t1pF/YF9yoewJ4jRb81+eJh6ooiJc/Wcf4Q=' 'sha256-DbJRq5oMOtYpCrgg09UUjyl2raK1Sf9SInh7FEKwFCc=' 'sha256-Of6bKLvA1oMSW7NbddQ/Dy7Sr6KRNXN7zPkkAKvcvhw=' 'sha256-SXQriRiK53rePkmGOVRjl0UOUlAR3A/yY3ZgcIoP++E=' 'sha256-SnXZTsAFeE4q0bUr8YcHPCs0P6P0Z2BCFduMrPmT/qY=' 'sha256-TDrlIGTtJPCkfU0mqg1lQ4bvUYPArm6OG2AeUHzv9fo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5GzelFr4t1pF/YF9yoewJ4jRb81+eJh6ooiJc/Wcf4Q=' 'sha256-DbJRq5oMOtYpCrgg09UUjyl2raK1Sf9SInh7FEKwFCc=' 'sha256-HUOCka+CbniPo4PYFlYtmwHT7DcsFaDlxMzoZMFiVyc=' 'sha256-Of6bKLvA1oMSW7NbddQ/Dy7Sr6KRNXN7zPkkAKvcvhw=' 'sha256-TDrlIGTtJPCkfU0mqg1lQ4bvUYPArm6OG2AeUHzv9fo=' 'sha256-WVvZoB0HnrPGCzZNvjjCJT9gAxOc5gx/cLaLl5yzWEQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -206,10 +206,7 @@ html.a-font body,html.a-font body *{font-family:Arial,"Segoe UI",sans-serif!impo
 html.a-stop *,html.a-stop *::before,html.a-stop *::after{animation:none!important;transition:none!important}html.a-stop #glow,html.a-stop .tstage .lt{display:none!important}
 </style>
 <style id="invcss">
-.pban[data-k=invite]{height:auto!important;aspect-ratio:1774/887;max-height:640px;background:#f7ecd6 url(img/invite-banner.jpg) center/contain no-repeat!important;cursor:pointer}
-.pban[data-k=invite]::after{display:none}
-.pban[data-k=invite] .wrap{position:absolute;inset:0;opacity:0}
-.pban[data-k=invite] h1,.pban[data-k=invite] .crumb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pban[data-k=invite]{height:clamp(200px,20vw,300px);background:radial-gradient(120% 140% at 85% 0%,#1f3a8a 0%,#0b1640 55%,#070f2e 100%)!important}.pban[data-k=invite]::after{display:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .iv-lead{font-size:19px;margin:-4px 0 18px}
 .iv-steps{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
@@ -282,7 +279,7 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 <a class="skip" href="#content">דילוג לתוכן</a>
 <header><i class="orn a"></i><i class="orn b"></i><i class="orn c"></i><i class="orn d"></i><div class="wrap">
 <a class="logo" href="./" aria-label="הכל לבר מצווה - דף הבית"><img class="lg-l" src="img/logo-main.png" alt="הכל לבר מצווה"><img class="lg-d" src="img/logo-main-dark.png" alt="הכל לבר מצווה"><i class="lboy" aria-hidden="true"></i></a>
-<nav id="nav"><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="invitations.html">הזמנות</a><a href="planning.html" class="navplan">תכנון ותקציב</a></nav>
+<nav id="nav"><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="invitations.html">עיצוב הזמנה</a><a href="planning.html" class="navplan">תכנון ותקציב</a></nav>
 <div class="acts"><button class="fav" id="favBtn" aria-label="מועדפים"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><b id="favN">0</b></button>
 <button class="login" id="loginBtn">כניסה</button><button class="burger" id="burger" aria-label="תפריט">☰</button></div>
 </div></header>
@@ -309,7 +306,7 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 <svg class="swash" viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M2 11 Q150 -2 298 7" stroke="#c8962b" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
 <p>מהשיעור הראשון ועד לרחבת הריקודים</p>
 <form class="search" id="heroForm">
-<select class="sel" id="hCat" aria-label="מה מחפשים?"><option value="tutors">מה מחפשים? מורה פרטי</option><option value="parasha">מצא את הפרשה שלי</option><option value="syn">בית כנסת</option><option value="shop">תשמישי קדושה</option><option value="dj">דיג׳יי</option><option value="photo">צלמים</option><option value="halls">אולמות</option><option value="invite">הזמנות לבר מצווה</option><option value="plan">תכנון ומחשבון עלויות</option></select>
+<select class="sel" id="hCat" aria-label="מה מחפשים?"><option value="tutors">מה מחפשים? מורה פרטי</option><option value="parasha">מצא את הפרשה שלי</option><option value="syn">בית כנסת</option><option value="shop">תשמישי קדושה</option><option value="dj">דיג׳יי</option><option value="photo">צלמים</option><option value="halls">אולמות</option><option value="invite">עיצוב הזמנה</option><option value="plan">תכנון ומחשבון עלויות</option></select>
 <select class="sel" id="hReg" aria-label="אזור"></select>
 <button class="btn" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>חיפוש</button>
 </form>
@@ -510,7 +507,7 @@ footer .s{color:var(--gold);font-weight:700}
 </div></section>
 
 <section class="list" id="invite" data-view="invite" hidden><div class="wrap">
-<h2>מערכת הזמנות לבר מצווה</h2>
+<h2>עיצוב הזמנה</h2>
 <p class="iv-lead">יוצרים הזמנה אישית ומקצועית תוך דקות, ושולחים בקלות בוואטסאפ. הכל נשמר רק אצלכם במכשיר.</p>
 <ol class="iv-steps" aria-label="שלבי יצירת ההזמנה"><li><a href="#ivGalBox"><b>1</b>בחירת עיצוב</a></li><li><a href="#ivForm"><b>2</b>הוספת פרטים</a></li><li><a href="#ivPrevBox"><b>3</b>תצוגה מקדימה</a></li><li><a href="#ivSend"><b>4</b>שליחה בוואטסאפ</a></li></ol>
 <div class="iv-app" id="ivApp">
@@ -633,7 +630,7 @@ footer .s{color:var(--gold);font-weight:700}
 </div></div></section>
 <footer><div class="wrap">
 <div class="fg"><div><h3>הכל לבר מצווה</h3><p class="s">מהשיעור הראשון ועד לרחבת הריקודים</p><p>כל הספקים לבר המצווה במקום אחד: מורים, בתי כנסת, תשמישי קדושה, דיג׳יי, צלמים ואולמות בכל הארץ.</p></div>
-<div><h3>קטגוריות</h3><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="invitations.html">הזמנות לבר מצווה</a><a href="planning.html">תכנון האירוע ומחשבון עלויות</a></div>
+<div><h3>קטגוריות</h3><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="invitations.html">עיצוב הזמנה</a><a href="planning.html">תכנון האירוע ומחשבון עלויות</a></div>
 <div><h3>לספקים</h3><a href="#" id="joinLink">הצטרפות כספק</a><a href="#" id="contactLink">צור קשר</a></div>
 <div><h3>מידע ומדיניות</h3><a href="terms.html">תנאי שימוש</a><a href="privacy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a></div></div>
 <div class="copy">© 2026 הכל לבר מצווה · כל הזכויות שמורות · <a href="terms.html">תנאי שימוש</a> · <a href="privacy.html">פרטיות</a> · <a href="accessibility.html">נגישות</a> · פותח על ידי Osmo Softwares</div>
@@ -670,7 +667,7 @@ const heart=k=>`<button class="heart pl" data-plan="${k}" aria-label="הוספה
 const ini=n=>n.replace(/^(הרב|DJ)\s/,'').trim()[0];
 const none='<p class="empty">לא נמצאו תוצאות. נסו אזור אחר או הסירו סינון.</p>';
 
-const cats=[['tutors','tutor','מורה פרטי','הכנה לבר מצווה'],['syn','syn-card.jpg','בתי כנסת','עלייה לתורה'],['shop','shop-card.jpg','תשמישי קדושה','תפילין, כיפה וטלית'],['dj','dj-card.jpg','דיג׳יי','מוזיקה לאירוע'],['photo','photo-card.jpg','צלמים','סטילס ווידאו'],['halls','hall-card.jpg','אולמות','אולמות וגני אירועים'],['invite','invite-card.jpg','הזמנות','עיצוב ושליחה']];
+const cats=[['tutors','tutor','מורה פרטי','הכנה לבר מצווה'],['syn','syn-card.jpg','בתי כנסת','עלייה לתורה'],['shop','shop-card.jpg','תשמישי קדושה','תפילין, כיפה וטלית'],['dj','dj-card.jpg','דיג׳יי','מוזיקה לאירוע'],['photo','photo-card.jpg','צלמים','סטילס ווידאו'],['halls','hall-card.jpg','אולמות','אולמות וגני אירועים'],['invite','invite-card.jpg','עיצוב הזמנה','ושליחה בוואטסאפ']];
 $('cgrid').innerHTML=cats.map(([id,img,t,s])=>`<a class="cat" href="${U(id)}"><img src="img/${img.includes('.')?img:img+'.jpg'}" alt="${t}" loading="lazy"><div><span><h3>${t}</h3><small>${s}</small></span><i>←</i></div></a>`).join('');
 
 function render(){
@@ -740,7 +737,7 @@ $('contactLink').onclick=e=>{e.preventDefault();open(`<h3>צור קשר</h3><p s
 box.addEventListener('submit',e=>{if(e.target.id!='cf')return;e.preventDefault();e.stopImmediatePropagation();const t=`שלום, הגעתי מאתר הכל לבר מצווה.\nשם: ${$('cName').value}\n${$('cMsg').value}`;window.open('https://wa.me/972546615619?text='+encodeURIComponent(t),'_blank','noopener');close()},true);
 $('burger').onclick=()=>$('nav').classList.toggle('open');
 $('nav').onclick=e=>{if(e.target.tagName=='A')$('nav').classList.remove('open')};
-const P={plan:['תכנון ותקציב','plan-banner.jpg'],tutors:['מורים פרטיים','tutor-banner.jpg'],parasha:['מצא את הפרשה','par-banner.jpg'],syn:['בתי כנסת','syn-banner.jpg'],shop:['תשמישי קדושה','shop-banner.jpg'],dj:['דיג׳יי','dj-banner.jpg'],photo:['צלמים','photo-banner.jpg'],halls:['אולמות','hall-banner.jpg'],invite:['הזמנות','invite-banner.jpg'],privacy:['מדיניות פרטיות','skyline.jpg'],access:['הצהרת נגישות','skyline.jpg'],terms:['תנאי שימוש','skyline.jpg']};const LEG=['privacy','access','terms'];
+const P={plan:['תכנון ותקציב','plan-banner.jpg'],tutors:['מורים פרטיים','tutor-banner.jpg'],parasha:['מצא את הפרשה','par-banner.jpg'],syn:['בתי כנסת','syn-banner.jpg'],shop:['תשמישי קדושה','shop-banner.jpg'],dj:['דיג׳יי','dj-banner.jpg'],photo:['צלמים','photo-banner.jpg'],halls:['אולמות','hall-banner.jpg'],invite:['עיצוב הזמנה','none'],privacy:['מדיניות פרטיות','skyline.jpg'],access:['הצהרת נגישות','skyline.jpg'],terms:['תנאי שימוש','skyline.jpg']};const LEG=['privacy','access','terms'];
 for(const k in P){const sec=$(k),w=sec.querySelector('.wrap');const h2=w.querySelector('h2');sec.insertAdjacentHTML('afterbegin',`<div class="pban" data-k="${k}" style="background-image:url(img/${P[k][1].includes('.')?P[k][1]:P[k][1]+'.jpg'})"><div class="wrap"><div class="crumb"><a href="./">דף הבית</a> › ${P[k][0]}</div><h1>${k=='parasha'?h2.textContent.replace('שלי','<span style="color:#e3b960">שלי</span>'):h2.textContent}</h1></div></div>`);h2.remove();
  w.insertAdjacentHTML('beforeend',`<div class="more">${Object.keys(P).filter(x=>x!=k&&!LEG.includes(x)).map(x=>`<a href="${U(x)}">${P[x][0]} ←</a>`).join('')}</div>`)}
 function route(){const h=location.hash.slice(1),pr=/^p-\d+$/.test(h);if(PAGE=='home'&&(P[h]||pr)){location.replace(U(pr?'shop':h)+(pr?'#'+h:''));return}const v=PAGE;
@@ -1007,7 +1004,7 @@ $('ivCopy').onclick=async()=>{try{await navigator.clipboard.writeText(msg());toa
 $('ivWa').onclick=async()=>{const b=await blob();const file=new File([b],fname(),{type:'image/jpeg'});const text=msg();
  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text});return}catch(e){if(e&&e.name=='AbortError')return}}
  await dl();window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener');toast('התמונה ירדה למכשיר. צרפו אותה להודעה בוואטסאפ')};
-const pb=document.querySelector('.pban[data-k=invite]');if(pb){pb.setAttribute('role','link');pb.tabIndex=0;pb.setAttribute('aria-label','התחילו לעצב הזמנה');const go=()=>$('ivApp').scrollIntoView({behavior:'smooth',block:'start'});pb.onclick=go;pb.onkeydown=e=>{if(e.key=='Enter')go()}}
+
 fill();if(S.f.ivDate&&hebAuto)hebOf(S.f.ivDate).then(v=>{S.f.ivHeb=v;$('ivHeb').value=v;redraw()});
 redraw();fontReady().then(redraw);document.fonts&&document.fonts.ready.then(redraw);
 }}
