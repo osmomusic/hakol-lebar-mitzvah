@@ -133,6 +133,31 @@ footer{position:relative}
 .login{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}#glow{display:none}.hero .pic{transform:none}}
 </style>
+<style id="playful">
+.logo{position:relative;transform-origin:70% 50%}
+.lboy{position:absolute;left:74.9%;top:1%;width:25.4%;aspect-ratio:1;background:url(img/logo-boy.png) center/contain no-repeat;pointer-events:none;transform-origin:50% 50%;animation:lbIdle 7s ease-in-out 2s infinite}
+@keyframes lbIdle{0%,84%,100%{transform:rotate(0)}87%{transform:rotate(-10deg) scale(1.06)}90%{transform:rotate(8deg) scale(1.06)}93%{transform:rotate(-5deg)}96%{transform:rotate(3deg)}}
+.logo:hover .lboy{animation:lbHop .7s cubic-bezier(.3,1.6,.5,1)}
+.logo.pop .lboy{animation:lbSpin .8s cubic-bezier(.25,1.4,.5,1)}
+.logo.pop{animation:lgJelly .6s ease}
+@keyframes lbHop{0%{transform:scale(1)}40%{transform:scale(1.14) rotate(-12deg)}70%{transform:scale(1.05) rotate(6deg)}100%{transform:scale(1) rotate(0)}}
+@keyframes lbSpin{0%{transform:scale(1) rotate(0)}50%{transform:scale(1.22) rotate(200deg)}100%{transform:scale(1) rotate(360deg)}}
+@keyframes lgJelly{0%,100%{transform:scale(1)}30%{transform:scale(1.06,.94)}55%{transform:scale(.97,1.03)}75%{transform:scale(1.02,.98)}}
+.cf{position:fixed;width:9px;height:9px;border-radius:2px;pointer-events:none;z-index:9999}
+.pban[data-k=tutors]{overflow:hidden}
+.tstage{position:absolute;left:0;top:0;width:1800px;height:600px;transform-origin:0 0;pointer-events:none}
+.tstage .tb{position:absolute;display:block;will-change:transform}
+.tstage .t{transform-origin:130px 273px;animation:tNod 5s ease-in-out infinite}
+.tstage .h{animation:tTap 6s ease-in-out infinite}
+.tstage .s{transform-origin:140px 247px;animation:sRead 3.6s ease-in-out infinite}
+@keyframes tNod{0%,100%{transform:rotate(0)}20%{transform:rotate(-1.2deg) translateY(1px)}35%{transform:rotate(.4deg)}55%{transform:rotate(-.6deg) translateY(1.5px)}75%{transform:rotate(.8deg)}}
+@keyframes tTap{0%,100%{transform:translate(0,0)}8%{transform:translate(0,-5px)}15%{transform:translate(0,0)}22%{transform:translate(0,-4px)}28%{transform:translate(0,0)}55%{transform:translate(-7px,1px)}62%{transform:translate(-7px,-4px)}69%{transform:translate(-7px,1px)}}
+@keyframes sRead{0%,100%{transform:rotate(0) translateX(0)}30%{transform:rotate(1.1deg) translate(-2px,2px)}55%{transform:rotate(.3deg) translate(-3px,1px)}80%{transform:rotate(-.6deg) translate(1px,0)}}
+.tstage .glow{position:absolute;left:560px;top:478px;width:70px;height:26px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,220,130,.75),rgba(255,200,90,0));mix-blend-mode:screen;animation:gRead 3.6s linear infinite}
+@keyframes gRead{0%{transform:translate(110px,-4px);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(-40px,14px);opacity:0}}
+.tstage .lt{position:absolute;left:470px;top:455px;font-weight:900;color:#f4cf72;text-shadow:0 0 12px rgba(255,200,80,.9);font-size:46px;opacity:0}
+@media (prefers-reduced-motion:reduce){.lboy,.tstage *{animation:none!important}}
+</style>
 </head>
 <body>
 
@@ -165,15 +190,13 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 @media(max-width:640px){header .wrap{padding:22px 30px 32px}nav{font-size:16px;column-gap:14px}nav a+a::before{content:none}nav a{padding:5px 0}.logo img{height:48px}.login{padding:0 12px;font-size:16px;min-height:42px}.fav{width:40px}.fav svg{width:26px;height:26px}}
 .burger{display:none!important}
 @media(max-width:420px){.logo img{height:46px}header .wrap{padding-inline:24px}nav{font-size:15px;column-gap:12px}}
-@media(max-width:640px){header::before,header::after{inset-inline:20px;height:4px}header::before{top:7px}header::after{bottom:7px}.orn{width:22px;height:26px}.orn.a,.orn.b{top:2px}.orn.c,.orn.d{bottom:2px}.orn.a,.orn.c{left:2px}.orn.b,.orn.d{right:2px}header .wrap,header.two .wrap{padding:15px 20px 13px;gap:6px;row-gap:2px}.logo img,header.two .logo img{height:36px}.acts{gap:6px}.tgl{min-width:34px;height:34px;padding:0 8px;font-size:12px;gap:4px}.tgl svg{width:15px;height:15px}.fav{width:32px;height:34px}.fav svg{width:22px;height:22px}.login,header.two .login{min-height:34px;padding:0 10px;font-size:14px;border-width:2px;border-radius:11px}nav,header.two nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;font-size:14.5px;column-gap:16px;padding-top:3px;-webkit-overflow-scrolling:touch}nav::-webkit-scrollbar{display:none}nav{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent);mask-image:linear-gradient(to left,#000 88%,transparent)}nav a,header.two nav a{padding:5px 0 6px;flex:none}}
 </style>
 <header><i class="orn a"></i><i class="orn b"></i><i class="orn c"></i><i class="orn d"></i><div class="wrap">
-<a class="logo" href="./" aria-label="הכל לבר מצווה - דף הבית"><img class="lg-l" src="img/logo-main.png" alt="הכל לבר מצווה"><img class="lg-d" src="img/logo-main-dark.png" alt="הכל לבר מצווה"></a>
+<a class="logo" href="./" aria-label="הכל לבר מצווה - דף הבית"><img class="lg-l" src="img/logo-main.png" alt="הכל לבר מצווה"><img class="lg-d" src="img/logo-main-dark.png" alt="הכל לבר מצווה"><i class="lboy" aria-hidden="true"></i></a>
 <nav id="nav"><a href="tutors.html">מורים פרטיים</a><a href="parasha.html">מצא את הפרשה</a><a href="synagogues.html">בתי כנסת</a><a href="judaica.html">תשמישי קדושה</a><a href="dj.html">דיג׳יי</a><a href="photographers.html">צלמים</a><a href="venues.html">אולמות</a><a href="planning.html" class="navplan">תכנון ותקציב</a></nav>
 <div class="acts"><button class="fav" id="favBtn" aria-label="מועדפים"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg><b id="favN">0</b></button>
 <button class="login" id="loginBtn">כניסה</button><button class="burger" id="burger" aria-label="תפריט">☰</button></div>
 </div></header>
-<script>{const f=location.pathname.split('/').pop()||'index.html',a=[...document.querySelectorAll('nav a')].find(x=>x.getAttribute('href')==f);if(a&&innerWidth<=640){const n=a.parentNode;n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-(n.clientWidth-a.offsetWidth)/2}}</script>
 
 <style>
 .hero{position:relative;background:linear-gradient(90deg,#fcf3e2 0%,#f7ead0 55%,#ecdcbc 100%);color:#0b1640;overflow:hidden}
@@ -660,6 +683,18 @@ if(matchMedia('(hover:hover)').matches&&!RM){const glow=$('glow');let raf=0,ev=n
 
 {const H=document.querySelector('header'),N=H.querySelector('nav'),W=H.querySelector('.wrap');const fit=()=>{if(!N||getComputedStyle(N).display=='none')return;H.classList.remove('two');if(getComputedStyle(N).flexWrap=='wrap')return;const r=[...W.children].map(e=>e.getBoundingClientRect());let o=N.scrollWidth>N.clientWidth+1;for(let i=0;i<r.length;i++)for(let j=i+1;j<r.length;j++){const a=r[i],b=r[j];if(a.width&&b.width&&a.left<b.right-1&&b.left<a.right-1&&a.top<b.bottom&&b.top<a.bottom)o=true}if(o)H.classList.add('two')};
 addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);addEventListener('load',fit);new MutationObserver(()=>requestAnimationFrame(fit)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});fit()}
+</script>
+<script>
+{const L=document.querySelector('header .logo'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(L){const burst=()=>{if(RM)return;const b=L.querySelector('.lboy').getBoundingClientRect(),cx=b.left+b.width/2,cy=b.top+b.height/2,C=['#d4a537','#f4cf72','#0b1640','#2a4bd7','#ffffff','#e26a8d'];for(let i=0;i<18;i++){const e=document.createElement('i');e.className='cf';e.style.left=cx+'px';e.style.top=cy+'px';e.style.background=C[i%C.length];document.body.appendChild(e);const a=Math.random()*Math.PI*2,d=50+Math.random()*70;e.animate([{transform:'translate(-50%,-50%) rotate(0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+40}px) rotate(${Math.random()*540}deg)`,opacity:0}],{duration:900+Math.random()*400,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>e.remove()}};
+ const pop=()=>{L.classList.remove('pop');void L.offsetWidth;L.classList.add('pop');burst();setTimeout(()=>L.classList.remove('pop'),850)};
+ L.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();pop();const pg=document.documentElement.dataset.page||'home',go=!['home','index'].includes(pg);setTimeout(()=>{go?location.href=L.href:scrollTo({top:0,behavior:'smooth'})},go?520:0)})}
+ const pb=document.querySelector('.pban[data-k=tutors]');
+ if(pb){pb.insertAdjacentHTML('afterbegin','<div class="tstage" aria-hidden="true"><img class="tb t" src="img/tb-teacher.png" alt="" style="left:235px;top:62px"><img class="tb h" src="img/tb-hand.png" alt="" style="left:285px;top:420px"><img class="tb s" src="img/tb-student.png" alt="" style="left:515px;top:98px"><i class="glow"></i></div>');
+  const S=pb.querySelector('.tstage');const fit=()=>{const W=pb.clientWidth,H=pb.clientHeight;if(!W)return;const k=Math.max(W/1800,H/600),bp=getComputedStyle(pb).backgroundPosition.split(' ').map(v=>parseFloat(v)/100);S.style.transform=`translate(${(W-1800*k)*bp[0]}px,${(H-600*k)*bp[1]}px) scale(${k})`};
+  new ResizeObserver(fit).observe(pb);addEventListener('load',fit);fit();
+  if(!RM){const A='אבגדהוזחטיכלמנסעפצקרשת';setInterval(()=>{if(!pb.offsetWidth||document.hidden)return;const e=document.createElement('span');e.className='lt';e.textContent=A[Math.random()*A.length|0];S.appendChild(e);const dx=(Math.random()-.5)*160;e.animate([{transform:'translate(0,0) scale(.6)',opacity:0},{opacity:1,offset:.2},{transform:`translate(${dx}px,-170px) scale(1.15) rotate(${dx/6}deg)`,opacity:0}],{duration:2600,easing:'ease-out'}).onfinish=()=>e.remove()},700)}}
+}
 </script>
 </body>
 </html>
