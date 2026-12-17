@@ -158,6 +158,24 @@ footer{position:relative}
 .tstage .lt{position:absolute;left:470px;top:455px;font-weight:900;color:#f4cf72;text-shadow:0 0 12px rgba(255,200,80,.9);font-size:46px;opacity:0}
 @media (prefers-reduced-motion:reduce){.lboy,.tstage *{animation:none!important}}
 </style>
+<style id="prodcss">
+.prod .ph{position:relative;text-decoration:none}.pno{position:absolute;top:12px;inset-inline-start:12px;min-width:34px;height:34px;padding:0 8px;border-radius:999px;display:grid;place-items:center;background:linear-gradient(135deg,#e3b960,#b8862b);color:#0b1640;font:800 15px/1 Outfit,system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.plink{color:inherit;text-decoration:none}.plink:hover{color:var(--gold)}
+.prod .bot{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.prod .btn.wa,.pacts .btn{white-space:nowrap}.pmore{white-space:nowrap;font-weight:700;color:var(--gold);text-decoration:none;font-size:14px}.pmore:hover{text-decoration:underline}
+.pd{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(16px,3vw,32px);border-radius:28px;background:var(--card,rgba(255,255,255,.7));border:1px solid rgba(212,165,55,.35);box-shadow:0 20px 50px -20px rgba(11,22,64,.35);backdrop-filter:blur(14px)}
+.pimg{position:relative;aspect-ratio:4/3;border-radius:20px;background:center/cover;box-shadow:0 14px 34px -14px rgba(0,0,0,.45);animation:pIn .7s cubic-bezier(.2,.8,.2,1) both}
+.pimg .pno{top:16px;inset-inline-start:16px;min-width:46px;height:46px;font-size:20px}
+.pcat{font-weight:700;color:var(--gold);letter-spacing:.3px}
+.pinfo h2{margin:.25em 0 .35em;font-size:clamp(28px,4vw,44px);line-height:1.15;font-weight:900}
+.pdesc{font-size:19px;margin:0 0 14px}
+.pfeat{margin:0 0 22px;padding:0;list-style:none;display:grid;gap:8px}.pfeat li{padding-inline-start:26px;position:relative}.pfeat li::before{content:"✦";position:absolute;inset-inline-start:0;color:var(--gold)}
+.pacts{display:flex;flex-wrap:wrap;gap:12px}.pacts .btn{flex:1 1 220px;justify-content:center;text-align:center}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid var(--gold);box-shadow:none}
+.pnav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid rgba(212,165,55,.3);font-weight:700}.pnav a{color:inherit;text-decoration:none}.pnav a:hover{color:var(--gold)}
+.pmore-h{margin:44px 0 16px;font-size:26px;font-weight:900}
+@keyframes pIn{from{opacity:0;transform:translateY(16px) scale(.97)}}
+@media(max-width:760px){.pd{grid-template-columns:1fr}.pnav{font-size:14px}}
+</style>
 </head>
 <body>
 
@@ -342,7 +360,7 @@ header:not(.two) nav{flex-wrap:nowrap}header:not(.two) nav a{white-space:nowrap}
 
 <section class="list" id="shop" data-view="shop" hidden><div class="wrap">
 <div class="lh"><div><h2>תשמישי קדושה</h2></div><div class="filt"><select class="sel" id="shopCat" aria-label="קטגוריה"><option value="">כל המוצרים</option><option>תפילין</option><option>טליתות</option><option>כיפות</option></select></div></div>
-<div class="grid" id="g-shop"></div><p class="note">מוצרים ומחירים לדוגמה</p></div></section>
+<div id="prodView" hidden></div><div class="grid" id="g-shop"></div><p class="note">מוצרים ומחירים לדוגמה</p></div></section>
 
 <section class="list" id="dj" data-view="dj" hidden><div class="wrap">
 <div class="lh"><div><h2>דיג׳יי לבר מצווה</h2><p>תקליטנים לבר מצווה בכל הארץ, לפי אזור והתמחות. לתיאום מחייגים ישירות לתקליטן.</p></div><div class="filt"><select class="sel" id="djSvc" aria-label="התמחות"><option value="">כל ההתמחויות</option><option value="דתי">אירועים דתיים</option><option value="חינה">חינות</option><option value="קריוקי">קריוקי</option><option value="הגברה">הגברה ותאורה</option><option value="ילדים">הפעלות לילדים ונוער</option></select><select class="sel" data-f="dj" aria-label="אזור"></select></div></div>
@@ -468,7 +486,13 @@ function render(){
  $('synCount').textContent=`${y.length} תוצאות`;{const l=$('synLoc');if(l){const v=st.syn.n?'c:'+st.syn.n:st.syn.r?'r:'+st.syn.r:'';if(l.value!==v)l.value=v}}
  const s=D.shop.filter(x=>!st.shop.c||x[1]==st.shop.c);
  const ic={'תפילין':'p-tefillin','טליתות':'p-tallit','כיפות':'p-kippa'};
- $('g-shop').innerHTML=s.map(x=>{const i=D.shop.indexOf(x),u=SITE+'judaica.html#p-'+(i+1),t=`שלום הרב מעיין, אשמח לקבל הצעת מחיר על: ${x[0]} (${x[1]}).\nקישור למוצר: ${u}`;return `<div class="it prod" id="p-${i+1}"><div class="ph" style="background-image:url(img/${ic[x[1]]}.jpg)"></div><div class="b"><div class="m">${x[1]}</div><h4>${x[0]}</h4><div class="m">${x[3]}</div><div class="bot"><a class="btn sm wa" href="https://wa.me/972548077049?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">לקבלת הצעת מחיר בוואטסאפ</a></div></div></div>`}).join('');
+ window.D_SHOP=D.shop;const PID=+document.documentElement.dataset.pid||0,PF=i=>`judaica-${i+1}.html`,waL=(x,i)=>`https://wa.me/972548077049?text=${encodeURIComponent(`שלום הרב מעיין, אשמח לקבל הצעת מחיר על מוצר מס׳ ${i+1}: ${x[0]} (${x[1]}).\nקישור למוצר: ${SITE+PF(i)}`)}`;
+ const card=(x,i)=>`<div class="it prod" id="p-${i+1}"><a class="ph" href="${PF(i)}" aria-label="${x[0]}" style="background-image:url(img/${ic[x[1]]}.jpg)"><span class="pno">${i+1}</span></a><div class="b"><div class="m">מוצר מס׳ ${i+1} · ${x[1]}</div><h4><a class="plink" href="${PF(i)}">${x[0]}</a></h4><div class="m">${x[3]}</div><div class="bot"><a class="btn sm wa" href="${waL(x,i)}" target="_blank" rel="noopener">הצעת מחיר בוואטסאפ</a><a class="pmore" href="${PF(i)}">לדף המוצר ←</a></div></div></div>`;
+ if(PID&&D.shop[PID-1]){const i=PID-1,x=D.shop[i],n=D.shop.length,pr=(i-1+n)%n,nx=(i+1)%n;
+  document.querySelector('#shop .lh').style.display='none';$('g-shop').hidden=true;document.querySelector('#shop .note').hidden=true;const pv=$('prodView');pv.hidden=false;
+  pv.innerHTML=`<article class="pd"><div class="pimg" style="background-image:url(img/${ic[x[1]]}.jpg)"><span class="pno">${i+1}</span></div><div class="pinfo"><div class="pcat">מוצר מס׳ ${i+1} · ${x[1]}</div><h2>${x[0]}</h2><p class="pdesc">${x[3]}</p><ul class="pfeat"><li>המחיר נקבע לפי בחירה ודגם, ומקבלים הצעת מחיר אישית</li><li>ייעוץ והתאמה אישית לבר המצווה</li><li>מענה מהרב מעיין, חב״ד קריית ביאליק</li></ul><div class="pacts"><a class="btn wa" href="${waL(x,i)}" target="_blank" rel="noopener">לקבלת הצעת מחיר בוואטסאפ</a><button class="btn ghost" type="button" id="pShare">שיתוף המוצר</button></div><div class="pnav"><a href="${PF(pr)}">→ מוצר מס׳ ${pr+1}</a><a href="judaica.html">כל המוצרים</a><a href="${PF(nx)}">מוצר מס׳ ${nx+1} ←</a></div></div></article><h3 class="pmore-h">מוצרים נוספים</h3><div class="grid">${D.shop.map((y,j)=>j==i?'':card(y,j)).join('')}</div>`;
+  $('pShare').onclick=async()=>{const u=SITE+PF(i);try{if(navigator.share){await navigator.share({title:x[0],url:u});return}await navigator.clipboard.writeText(u);toast('הקישור הועתק')}catch(e){}}}
+ $('g-shop').innerHTML=s.map(x=>card(x,D.shop.indexOf(x))).join('');
  const SV={'דתי':/דתי|חרד|חסיד|הפרדה/,'חינה':/חינ/,'קריוקי':/קריוקי/,'הגברה':/הגברה|תאורה|וידאו|לייזר/,'ילדים':/ילדים|נוער/};const d=D.dj.filter(x=>(!st.dj.r||inR(x[1],st.dj.r))&&(!st.dj.style||SV[st.dj.style].test(x[4])));
  $('g-dj').innerHTML=d.map(x=>`<div class="it"><div class="top"><div class="av">🎧</div><div><h4>${x[0]}</h4><div class="m">📍 ${x[2]} · ${x[1]}</div></div></div><div class="tags">${x[6]?'<span>מגיע לכל האזור</span>':''}${x[4]?x[4].split(/,\s*/).map(g=>`<span>${g}</span>`).join(''):''}</div><div class="bot"><a class="btn sm tel" href="tel:${x[3].replace(/-/g,'')}" aria-label="חיוג ל${x[0]}">📞 <span dir="ltr">${x[3]}</span></a><span>${x[5]?`<a class="heart maplink" href="${x[5]}" target="_blank" rel="noopener" title="עמוד התקליטן" aria-label="עמוד התקליטן ${x[0]}">↗</a>`:''}${heart('d'+x[0])}</span></div></div>`).join('')||none;$('djCount').textContent=`${d.length} תקליטנים`;
  const p=D.photo.filter(x=>(!st.photo.r||inR(x[1],st.photo.r))&&(!st.photo.t||x[2].includes(st.photo.t)));
@@ -695,6 +719,11 @@ if(L){const burst=()=>{if(RM)return;const b=L.querySelector('.lboy').getBounding
   new ResizeObserver(fit).observe(pb);addEventListener('load',fit);fit();
   if(!RM){const A='אבגדהוזחטיכלמנסעפצקרשת';setInterval(()=>{if(!pb.offsetWidth||document.hidden)return;const e=document.createElement('span');e.className='lt';e.textContent=A[Math.random()*A.length|0];S.appendChild(e);const dx=(Math.random()-.5)*160;e.animate([{transform:'translate(0,0) scale(.6)',opacity:0},{opacity:1,offset:.2},{transform:`translate(${dx}px,-170px) scale(1.15) rotate(${dx/6}deg)`,opacity:0}],{duration:2600,easing:'ease-out'}).onfinish=()=>e.remove()},700)}}
 }
+</script>
+<script>
+{const pid=+document.documentElement.dataset.pid||0,pg=document.documentElement.dataset.page;
+ if(pg=='shop'&&!pid){const m=location.hash.match(/^#p-(\d+)$/);if(m)location.replace(`judaica-${m[1]}.html`)}
+ if(pid){const x=D_SHOP[pid-1];if(x){document.title=`${x[0]} | מוצר מס׳ ${pid} | הכל לבר מצווה`;const b=document.querySelector('.pban[data-k=shop]');if(b){b.querySelector('.crumb').innerHTML=`<a href="./">דף הבית</a> › <a href="judaica.html">תשמישי קדושה</a> › מוצר מס׳ ${pid}`;b.querySelector('h1').textContent=x[0]}}}}
 </script>
 </body>
 </html>
