@@ -2,7 +2,8 @@
 <html lang="he" dir="rtl" data-page="dj">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/Jrnr7BA6b36az3PycwFr1cE1Dk9sN15xTmEdmN7wqs=' 'sha256-EGNkTOocu0dBigfBsJKldTtOCVJ17WSVJhkwfEg7dwk=' 'sha256-Tqo2fsKNZS0fTgsxeS+fBIbAkZpAu6Ev49vG773D2TU=' 'sha256-Wrrxs5Zlzg6k/BoBYjhL47GbAlTRLkoS4EOZqnyyGVw=' 'sha256-WyPAcBxa1awD4WagVVOFtW3GhH8BV812yJUYJUlhF3E=' 'sha256-aVX7KlliQ3dHZgnXCA4ZqY4EBYHqgQM5tzRgOtX/290=' 'sha256-tnpvUQ/P9qAs7ZUkCMG8wF3b03afqbq3vqoUXZNfDPc='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/Jrnr7BA6b36az3PycwFr1cE1Dk9sN15xTmEdmN7wqs=' 'sha256-9HXO0M+GULA5wMC17g+x31zGrwyrYLZd0bcdHkSq8CI=' 'sha256-O5b9tEJJQW6IVmAL9E2oj1iH5ORUqWeSdOl48B8yXpI=' 'sha256-Wrrxs5Zlzg6k/BoBYjhL47GbAlTRLkoS4EOZqnyyGVw=' 'sha256-WyPAcBxa1awD4WagVVOFtW3GhH8BV812yJUYJUlhF3E=' 'sha256-aVX7KlliQ3dHZgnXCA4ZqY4EBYHqgQM5tzRgOtX/290=' 'sha256-tnpvUQ/P9qAs7ZUkCMG8wF3b03afqbq3vqoUXZNfDPc=' 'sha256-z2KvAxtdgzIzF08z15Ci87y+WLe66q2m/A05ZQy+mPA='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'none'; manifest-src 'self'">
+<script>if(window.top!==window.self){document.documentElement.style.display="none";try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -923,7 +924,7 @@ const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s
 /* theme */
 const acts=document.querySelector('header .acts');
 acts.insertAdjacentHTML('afterbegin','<span id="langWrap"><button class="tgl" id="langBtn" aria-haspopup="true" aria-expanded="false" title="Language / שפה"><span class="sr">Language / שפה </span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><b>עב</b></button><div id="langMenu" role="menu" hidden><button role="menuitemradio" data-l="he" aria-checked="true" lang="he">עברית</button><button role="menuitemradio" data-l="en" lang="en">English</button><button role="menuitemradio" data-l="ru" lang="ru">Русский</button><button role="menuitemradio" data-l="fr" lang="fr">Français</button><button role="menuitemradio" data-l="es" lang="es">Español</button></div></span><button class="tgl" id="themeBtn" aria-label="מצב כהה" title="מצב כהה / בהיר"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>');
-const setTheme=t=>{root.dataset.theme=t;store.set('bm-theme',t)};
+const setTheme=t=>{t=t=='dark'?'dark':'light';root.dataset.theme=t;store.set('bm-theme',t)};
 setTheme(store.get('bm-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
 $('themeBtn').onclick=()=>setTheme(root.dataset.theme=='dark'?'light':'dark');
 /* language */
@@ -982,7 +983,7 @@ if(L){const burst=()=>{if(RM)return;const b=L.querySelector('.lboy').getBounding
 });</script>
 <script>document.addEventListener("DOMContentLoaded",()=>{
 {const pid=+document.documentElement.dataset.pid||0,pg=document.documentElement.dataset.page;
- if(pg=='shop'&&!pid){const m=location.hash.match(/^#p-(\d+)$/);if(m)location.replace(`judaica-${m[1]}.html`)}
+ if(pg=='shop'&&!pid){const m=location.hash.match(/^#p-(\d+)$/);if(m){const n=+m[1];if(n>=1&&n<=D_SHOP.length)location.replace(`judaica-${n}.html`)}}
  if(pid){const x=D_SHOP[pid-1];if(x){document.title=`${x[0]} | מוצר מס׳ ${pid} | הכל לבר מצווה`;const b=document.querySelector('.pban[data-k=shop]');if(b){b.querySelector('.crumb').innerHTML=`<a href="./">דף הבית</a> › <a href="judaica.html">תשמישי קדושה</a> › מוצר מס׳ ${pid}`;b.querySelector('h1').textContent=x[0]}}}}
 });</script>
 <script>document.addEventListener("DOMContentLoaded",()=>{
